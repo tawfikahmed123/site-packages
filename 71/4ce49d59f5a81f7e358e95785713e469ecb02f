@@ -1,0 +1,3046 @@
+_yaml/__init__.py
+  h_a1ca0e9b4f9d10 1-33
+annotated_doc-0.0.4.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+annotated_doc-0.0.4.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-145
+annotated_doc-0.0.4.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-11
+annotated_doc-0.0.4.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+annotated_doc-0.0.4.dist-info/entry_points.txt
+  h_a1ca0e9b4f9d10 1-4
+annotated_doc-0.0.4.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-21
+annotated_doc/__init__.py
+  h_a1ca0e9b4f9d10 1-3
+annotated_doc/main.py
+  h_a1ca0e9b4f9d10 1-36
+annotated_types-0.7.0.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+annotated_types-0.7.0.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-295
+annotated_types-0.7.0.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-10
+annotated_types-0.7.0.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+annotated_types-0.7.0.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-21
+annotated_types/__init__.py
+  h_a1ca0e9b4f9d10 1-432
+annotated_types/test_cases.py
+  h_a1ca0e9b4f9d10 1-151
+anyio-4.12.1.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+anyio-4.12.1.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-96
+anyio-4.12.1.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-92
+anyio-4.12.1.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-5
+anyio-4.12.1.dist-info/entry_points.txt
+  h_a1ca0e9b4f9d10 1-2
+anyio-4.12.1.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-20
+anyio-4.12.1.dist-info/top_level.txt
+  h_a1ca0e9b4f9d10 1
+anyio/__init__.py
+  h_a1ca0e9b4f9d10 1-111
+anyio/_backends/_asyncio.py
+  h_a1ca0e9b4f9d10 1-2980
+anyio/_backends/_trio.py
+  h_a1ca0e9b4f9d10 1-1346
+anyio/_core/_asyncio_selector_thread.py
+  h_a1ca0e9b4f9d10 1-167
+anyio/_core/_contextmanagers.py
+  h_a1ca0e9b4f9d10 1-200
+anyio/_core/_eventloop.py
+  h_a1ca0e9b4f9d10 1-234
+anyio/_core/_exceptions.py
+  h_a1ca0e9b4f9d10 1-156
+anyio/_core/_fileio.py
+  h_a1ca0e9b4f9d10 1-797
+anyio/_core/_resources.py
+  h_a1ca0e9b4f9d10 1-18
+anyio/_core/_signals.py
+  h_a1ca0e9b4f9d10 1-29
+anyio/_core/_sockets.py
+  h_a1ca0e9b4f9d10 1-1003
+anyio/_core/_streams.py
+  h_a1ca0e9b4f9d10 1-52
+anyio/_core/_subprocesses.py
+  h_a1ca0e9b4f9d10 1-202
+anyio/_core/_synchronization.py
+  h_a1ca0e9b4f9d10 1-753
+anyio/_core/_tasks.py
+  h_a1ca0e9b4f9d10 1-173
+anyio/_core/_tempfile.py
+  h_a1ca0e9b4f9d10 1-616
+anyio/_core/_testing.py
+  h_a1ca0e9b4f9d10 1-82
+anyio/_core/_typedattr.py
+  h_a1ca0e9b4f9d10 1-81
+anyio/abc/__init__.py
+  h_a1ca0e9b4f9d10 1-58
+anyio/abc/_eventloop.py
+  h_a1ca0e9b4f9d10 1-414
+anyio/abc/_resources.py
+  h_a1ca0e9b4f9d10 1-33
+anyio/abc/_sockets.py
+  h_a1ca0e9b4f9d10 1-405
+anyio/abc/_streams.py
+  h_a1ca0e9b4f9d10 1-239
+anyio/abc/_subprocesses.py
+  h_a1ca0e9b4f9d10 1-79
+anyio/abc/_tasks.py
+  h_a1ca0e9b4f9d10 1-117
+anyio/abc/_testing.py
+  h_a1ca0e9b4f9d10 1-65
+anyio/from_thread.py
+  h_a1ca0e9b4f9d10 1-578
+anyio/functools.py
+  h_a1ca0e9b4f9d10 1-375
+anyio/lowlevel.py
+  h_a1ca0e9b4f9d10 1-196
+anyio/pytest_plugin.py
+  h_a1ca0e9b4f9d10 1-302
+anyio/streams/buffered.py
+  h_a1ca0e9b4f9d10 1-188
+anyio/streams/file.py
+  h_a1ca0e9b4f9d10 1-154
+anyio/streams/memory.py
+  h_a1ca0e9b4f9d10 1-325
+anyio/streams/stapled.py
+  h_a1ca0e9b4f9d10 1-147
+anyio/streams/text.py
+  h_a1ca0e9b4f9d10 1-176
+anyio/streams/tls.py
+  h_a1ca0e9b4f9d10 1-424
+anyio/to_interpreter.py
+  h_a1ca0e9b4f9d10 1-246
+anyio/to_process.py
+  h_a1ca0e9b4f9d10 1-266
+anyio/to_thread.py
+  h_a1ca0e9b4f9d10 1-78
+click-8.1.8.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+click-8.1.8.dist-info/LICENSE.txt
+  h_a1ca0e9b4f9d10 1-28
+click-8.1.8.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-74
+click-8.1.8.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-38
+click-8.1.8.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+click/__init__.py
+  h_a1ca0e9b4f9d10 1-75
+click/_compat.py
+  h_a1ca0e9b4f9d10 1-623
+click/_termui_impl.py
+  h_a1ca0e9b4f9d10 1-788
+click/_textwrap.py
+  h_a1ca0e9b4f9d10 1-49
+click/_winconsole.py
+  h_a1ca0e9b4f9d10 1-279
+click/core.py
+  h_a1ca0e9b4f9d10 1-3047
+click/decorators.py
+  h_a1ca0e9b4f9d10 1-562
+click/exceptions.py
+  h_a1ca0e9b4f9d10 1-296
+click/formatting.py
+  h_a1ca0e9b4f9d10 1-301
+click/globals.py
+  h_a1ca0e9b4f9d10 1-67
+click/parser.py
+  h_a1ca0e9b4f9d10 1-531
+click/shell_completion.py
+  h_a1ca0e9b4f9d10 1-603
+click/termui.py
+  h_a1ca0e9b4f9d10 1-784
+click/testing.py
+  h_a1ca0e9b4f9d10 1-483
+click/types.py
+  h_a1ca0e9b4f9d10 1-1093
+click/utils.py
+  h_a1ca0e9b4f9d10 1-624
+dotenv/__init__.py
+  h_a1ca0e9b4f9d10 1-51
+dotenv/__main__.py
+  h_a1ca0e9b4f9d10 1-6
+dotenv/cli.py
+  h_a1ca0e9b4f9d10 1-218
+dotenv/ipython.py
+  h_a1ca0e9b4f9d10 1-50
+dotenv/main.py
+  h_a1ca0e9b4f9d10 1-435
+dotenv/parser.py
+  h_a1ca0e9b4f9d10 1-182
+dotenv/py.typed
+  h_a1ca0e9b4f9d10 1
+dotenv/variables.py
+  h_a1ca0e9b4f9d10 1-86
+dotenv/version.py
+  h_a1ca0e9b4f9d10 1
+exceptiongroup-1.3.1.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+exceptiongroup-1.3.1.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-159
+exceptiongroup-1.3.1.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-18
+exceptiongroup-1.3.1.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+exceptiongroup-1.3.1.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-73
+exceptiongroup/__init__.py
+  h_a1ca0e9b4f9d10 1-46
+exceptiongroup/_catch.py
+  h_a1ca0e9b4f9d10 1-138
+exceptiongroup/_exceptions.py
+  h_a1ca0e9b4f9d10 1-336
+exceptiongroup/_formatting.py
+  h_a1ca0e9b4f9d10 1-602
+exceptiongroup/_suppress.py
+  h_a1ca0e9b4f9d10 1-55
+exceptiongroup/_version.py
+  h_a1ca0e9b4f9d10 1-34
+fastapi-0.128.8.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+fastapi-0.128.8.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-640
+fastapi-0.128.8.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-103
+fastapi-0.128.8.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+fastapi-0.128.8.dist-info/entry_points.txt
+  h_a1ca0e9b4f9d10 1-5
+fastapi-0.128.8.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-21
+fastapi/__init__.py
+  h_a1ca0e9b4f9d10 1-25
+fastapi/__main__.py
+  h_a1ca0e9b4f9d10 1-3
+fastapi/_compat/__init__.py
+  h_a1ca0e9b4f9d10 1-40
+fastapi/_compat/shared.py
+  h_a1ca0e9b4f9d10 1-216
+fastapi/_compat/v2.py
+  h_a1ca0e9b4f9d10 1-435
+fastapi/applications.py
+  h_a1ca0e9b4f9d10 1-4672
+fastapi/background.py
+  h_a1ca0e9b4f9d10 1-60
+fastapi/cli.py
+  h_a1ca0e9b4f9d10 1-13
+fastapi/concurrency.py
+  h_a1ca0e9b4f9d10 1-41
+fastapi/datastructures.py
+  h_a1ca0e9b4f9d10 1-183
+fastapi/dependencies/models.py
+  h_a1ca0e9b4f9d10 1-193
+fastapi/dependencies/utils.py
+  h_a1ca0e9b4f9d10 1-1027
+fastapi/encoders.py
+  h_a1ca0e9b4f9d10 1-346
+fastapi/exception_handlers.py
+  h_a1ca0e9b4f9d10 1-34
+fastapi/exceptions.py
+  h_a1ca0e9b4f9d10 1-256
+fastapi/logger.py
+  h_a1ca0e9b4f9d10 1-3
+fastapi/middleware/__init__.py
+  h_a1ca0e9b4f9d10 1
+fastapi/middleware/asyncexitstack.py
+  h_a1ca0e9b4f9d10 1-18
+fastapi/middleware/cors.py
+  h_a1ca0e9b4f9d10 1
+fastapi/middleware/gzip.py
+  h_a1ca0e9b4f9d10 1
+fastapi/middleware/httpsredirect.py
+  h_a1ca0e9b4f9d10 1-3
+fastapi/middleware/trustedhost.py
+  h_a1ca0e9b4f9d10 1-3
+fastapi/middleware/wsgi.py
+  h_a1ca0e9b4f9d10 1-3
+fastapi/openapi/constants.py
+  h_a1ca0e9b4f9d10 1-3
+fastapi/openapi/docs.py
+  h_a1ca0e9b4f9d10 1-375
+fastapi/openapi/models.py
+  h_a1ca0e9b4f9d10 1-435
+fastapi/openapi/utils.py
+  h_a1ca0e9b4f9d10 1-572
+fastapi/param_functions.py
+  h_a1ca0e9b4f9d10 1-2461
+fastapi/params.py
+  h_a1ca0e9b4f9d10 1-755
+fastapi/requests.py
+  h_a1ca0e9b4f9d10 1-2
+fastapi/responses.py
+  h_a1ca0e9b4f9d10 1-48
+fastapi/routing.py
+  h_a1ca0e9b4f9d10 1-4634
+fastapi/security/__init__.py
+  h_a1ca0e9b4f9d10 1-15
+fastapi/security/api_key.py
+  h_a1ca0e9b4f9d10 1-318
+fastapi/security/base.py
+  h_a1ca0e9b4f9d10 1-6
+fastapi/security/http.py
+  h_a1ca0e9b4f9d10 1-423
+fastapi/security/oauth2.py
+  h_a1ca0e9b4f9d10 1-693
+fastapi/security/open_id_connect_url.py
+  h_a1ca0e9b4f9d10 1-94
+fastapi/security/utils.py
+  h_a1ca0e9b4f9d10 1-10
+fastapi/staticfiles.py
+  h_a1ca0e9b4f9d10 1
+fastapi/templating.py
+  h_a1ca0e9b4f9d10 1
+fastapi/testclient.py
+  h_a1ca0e9b4f9d10 1
+fastapi/types.py
+  h_a1ca0e9b4f9d10 1-11
+fastapi/utils.py
+  h_a1ca0e9b4f9d10 1-138
+fastapi/websockets.py
+  h_a1ca0e9b4f9d10 1-3
+h11-0.16.0.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+h11-0.16.0.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-202
+h11-0.16.0.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-29
+h11-0.16.0.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-5
+h11-0.16.0.dist-info/licenses/LICENSE.txt
+  h_a1ca0e9b4f9d10 1-22
+h11-0.16.0.dist-info/top_level.txt
+  h_a1ca0e9b4f9d10 1
+h11/__init__.py
+  h_a1ca0e9b4f9d10 1-62
+h11/_abnf.py
+  h_a1ca0e9b4f9d10 1-132
+h11/_connection.py
+  h_a1ca0e9b4f9d10 1-659
+h11/_events.py
+  h_a1ca0e9b4f9d10 1-369
+h11/_headers.py
+  h_a1ca0e9b4f9d10 1-282
+h11/_readers.py
+  h_a1ca0e9b4f9d10 1-250
+h11/_receivebuffer.py
+  h_a1ca0e9b4f9d10 1-153
+h11/_state.py
+  h_a1ca0e9b4f9d10 1-365
+h11/_util.py
+  h_a1ca0e9b4f9d10 1-135
+h11/_version.py
+  h_a1ca0e9b4f9d10 1-16
+h11/_writers.py
+  h_a1ca0e9b4f9d10 1-145
+h11/py.typed
+  h_a1ca0e9b4f9d10 1
+httptools-0.8.0.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+httptools-0.8.0.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-131
+httptools-0.8.0.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-28
+httptools-0.8.0.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-6
+httptools-0.8.0.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-21
+httptools-0.8.0.dist-info/licenses/vendor/http-parser/LICENSE-MIT
+  h_a1ca0e9b4f9d10 1-19
+httptools-0.8.0.dist-info/licenses/vendor/llhttp/LICENSE
+  h_a1ca0e9b4f9d10 1-22
+httptools-0.8.0.dist-info/top_level.txt
+  h_a1ca0e9b4f9d10 1
+httptools/__init__.py
+  h_a1ca0e9b4f9d10 1-35
+httptools/_version.py
+  h_a1ca0e9b4f9d10 1-13
+httptools/parser/__init__.py
+  h_a1ca0e9b4f9d10 1-28
+httptools/parser/cparser.pxd
+  h_a1ca0e9b4f9d10 1-167
+httptools/parser/errors.py
+  h_a1ca0e9b4f9d10 1-30
+httptools/parser/parser.pyi
+  h_a1ca0e9b4f9d10 1-58
+httptools/parser/parser.pyx
+  h_a1ca0e9b4f9d10 1-436
+httptools/parser/protocol.py
+  h_a1ca0e9b4f9d10 1-15
+httptools/parser/python.pxd
+  h_a1ca0e9b4f9d10 1-6
+httptools/parser/url_cparser.pxd
+  h_a1ca0e9b4f9d10 1-31
+httptools/parser/url_parser.pyi
+  h_a1ca0e9b4f9d10 1-13
+httptools/parser/url_parser.pyx
+  h_a1ca0e9b4f9d10 1-118
+idna-3.18.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+idna-3.18.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-155
+idna-3.18.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-28
+idna-3.18.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+idna-3.18.dist-info/entry_points.txt
+  h_a1ca0e9b4f9d10 1-3
+idna-3.18.dist-info/licenses/LICENSE.md
+  h_a1ca0e9b4f9d10 1-31
+idna/__init__.py
+  h_a1ca0e9b4f9d10 1-45
+idna/__main__.py
+  h_a1ca0e9b4f9d10 1-6
+idna/cli.py
+  h_a1ca0e9b4f9d10 1-128
+idna/codec.py
+  h_a1ca0e9b4f9d10 1-159
+idna/compat.py
+  h_a1ca0e9b4f9d10 1-41
+idna/core.py
+  h_a1ca0e9b4f9d10 1-648
+idna/idnadata.py
+  h_a1ca0e9b4f9d10 1-1897
+idna/intranges.py
+  h_a1ca0e9b4f9d10 1-55
+idna/package_data.py
+  h_a1ca0e9b4f9d10 1
+idna/uts46data.py
+  h_a1ca0e9b4f9d10 1-16896
+numpy-2.0.2.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+numpy-2.0.2.dist-info/LICENSE.txt
+  h_a1ca0e9b4f9d10 1-965
+numpy-2.0.2.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-1086
+numpy-2.0.2.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-1412
+numpy-2.0.2.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+numpy-2.0.2.dist-info/entry_points.txt
+  h_a1ca0e9b4f9d10 1-10
+numpy/__config__.py
+  h_a1ca0e9b4f9d10 1-162
+numpy/__init__.cython-30.pxd
+  h_a1ca0e9b4f9d10 1-1226
+numpy/__init__.pxd
+  h_a1ca0e9b4f9d10 1-1141
+numpy/__init__.py
+  h_a1ca0e9b4f9d10 1-538
+numpy/__init__.pyi
+  h_a1ca0e9b4f9d10 1-3915
+numpy/_configtool.py
+  h_a1ca0e9b4f9d10 1-39
+numpy/_core/__init__.py
+  h_a1ca0e9b4f9d10 1-180
+numpy/_core/__init__.pyi
+  h_a1ca0e9b4f9d10 1-2
+numpy/_core/_add_newdocs.py
+  h_a1ca0e9b4f9d10 1-6989
+numpy/_core/_add_newdocs_scalars.py
+  h_a1ca0e9b4f9d10 1-388
+numpy/_core/_asarray.py
+  h_a1ca0e9b4f9d10 1-134
+numpy/_core/_asarray.pyi
+  h_a1ca0e9b4f9d10 1-41
+numpy/_core/_dtype.py
+  h_a1ca0e9b4f9d10 1-376
+numpy/_core/_dtype_ctypes.py
+  h_a1ca0e9b4f9d10 1-120
+numpy/_core/_exceptions.py
+  h_a1ca0e9b4f9d10 1-172
+numpy/_core/_internal.py
+  h_a1ca0e9b4f9d10 1-959
+numpy/_core/_internal.pyi
+  h_a1ca0e9b4f9d10 1-30
+numpy/_core/_machar.py
+  h_a1ca0e9b4f9d10 1-356
+numpy/_core/_methods.py
+  h_a1ca0e9b4f9d10 1-251
+numpy/_core/_string_helpers.py
+  h_a1ca0e9b4f9d10 1-100
+numpy/_core/_type_aliases.py
+  h_a1ca0e9b4f9d10 1-119
+numpy/_core/_type_aliases.pyi
+  h_a1ca0e9b4f9d10 1-3
+numpy/_core/_ufunc_config.py
+  h_a1ca0e9b4f9d10 1-472
+numpy/_core/_ufunc_config.pyi
+  h_a1ca0e9b4f9d10 1-37
+numpy/_core/arrayprint.py
+  h_a1ca0e9b4f9d10 1-1797
+numpy/_core/arrayprint.pyi
+  h_a1ca0e9b4f9d10 1-134
+numpy/_core/cversions.py
+  h_a1ca0e9b4f9d10 1-13
+numpy/_core/defchararray.py
+  h_a1ca0e9b4f9d10 1-1312
+numpy/_core/defchararray.pyi
+  h_a1ca0e9b4f9d10 1-843
+numpy/_core/einsumfunc.py
+  h_a1ca0e9b4f9d10 1-1505
+numpy/_core/einsumfunc.pyi
+  h_a1ca0e9b4f9d10 1-183
+numpy/_core/fromnumeric.py
+  h_a1ca0e9b4f9d10 1-4010
+numpy/_core/fromnumeric.pyi
+  h_a1ca0e9b4f9d10 1-1083
+numpy/_core/function_base.py
+  h_a1ca0e9b4f9d10 1-559
+numpy/_core/function_base.pyi
+  h_a1ca0e9b4f9d10 1-202
+numpy/_core/getlimits.py
+  h_a1ca0e9b4f9d10 1-738
+numpy/_core/getlimits.pyi
+  h_a1ca0e9b4f9d10 1-6
+numpy/_core/include/numpy/__multiarray_api.c
+  h_a1ca0e9b4f9d10 1-376
+numpy/_core/include/numpy/__multiarray_api.h
+  h_a1ca0e9b4f9d10 1-1608
+numpy/_core/include/numpy/__ufunc_api.c
+  h_a1ca0e9b4f9d10 1-54
+numpy/_core/include/numpy/__ufunc_api.h
+  h_a1ca0e9b4f9d10 1-339
+numpy/_core/include/numpy/_neighborhood_iterator_imp.h
+  h_a1ca0e9b4f9d10 1-90
+numpy/_core/include/numpy/_numpyconfig.h
+  h_a1ca0e9b4f9d10 1-33
+numpy/_core/include/numpy/_public_dtype_api_table.h
+  h_a1ca0e9b4f9d10 1-86
+numpy/_core/include/numpy/arrayobject.h
+  h_a1ca0e9b4f9d10 1-7
+numpy/_core/include/numpy/arrayscalars.h
+  h_a1ca0e9b4f9d10 1-196
+numpy/_core/include/numpy/dtype_api.h
+  h_a1ca0e9b4f9d10 1-479
+numpy/_core/include/numpy/halffloat.h
+  h_a1ca0e9b4f9d10 1-70
+numpy/_core/include/numpy/ndarrayobject.h
+  h_a1ca0e9b4f9d10 1-304
+numpy/_core/include/numpy/ndarraytypes.h
+  h_a1ca0e9b4f9d10 1-1925
+numpy/_core/include/numpy/npy_1_7_deprecated_api.h
+  h_a1ca0e9b4f9d10 1-112
+numpy/_core/include/numpy/npy_2_compat.h
+  h_a1ca0e9b4f9d10 1-249
+numpy/_core/include/numpy/npy_2_complexcompat.h
+  h_a1ca0e9b4f9d10 1-28
+numpy/_core/include/numpy/npy_3kcompat.h
+  h_a1ca0e9b4f9d10 1-595
+numpy/_core/include/numpy/npy_common.h
+  h_a1ca0e9b4f9d10 1-1066
+numpy/_core/include/numpy/npy_cpu.h
+  h_a1ca0e9b4f9d10 1-129
+numpy/_core/include/numpy/npy_endian.h
+  h_a1ca0e9b4f9d10 1-77
+numpy/_core/include/numpy/npy_math.h
+  h_a1ca0e9b4f9d10 1-578
+numpy/_core/include/numpy/npy_no_deprecated_api.h
+  h_a1ca0e9b4f9d10 1-20
+numpy/_core/include/numpy/npy_os.h
+  h_a1ca0e9b4f9d10 1-42
+numpy/_core/include/numpy/numpyconfig.h
+  h_a1ca0e9b4f9d10 1-168
+numpy/_core/include/numpy/random/LICENSE.txt
+  h_a1ca0e9b4f9d10 1-21
+numpy/_core/include/numpy/random/bitgen.h
+  h_a1ca0e9b4f9d10 1-20
+numpy/_core/include/numpy/random/distributions.h
+  h_a1ca0e9b4f9d10 1-209
+numpy/_core/include/numpy/random/libdivide.h
+  h_a1ca0e9b4f9d10 1-2079
+numpy/_core/include/numpy/ufuncobject.h
+  h_a1ca0e9b4f9d10 1-306
+numpy/_core/include/numpy/utils.h
+  h_a1ca0e9b4f9d10 1-37
+numpy/_core/lib/npy-pkg-config/mlib.ini
+  h_a1ca0e9b4f9d10 1-12
+numpy/_core/lib/npy-pkg-config/npymath.ini
+  h_a1ca0e9b4f9d10 1-20
+numpy/_core/lib/pkgconfig/numpy.pc
+  h_a1ca0e9b4f9d10 1-7
+numpy/_core/memmap.py
+  h_a1ca0e9b4f9d10 1-351
+numpy/_core/memmap.pyi
+  h_a1ca0e9b4f9d10 1-3
+numpy/_core/multiarray.py
+  h_a1ca0e9b4f9d10 1-1749
+numpy/_core/multiarray.pyi
+  h_a1ca0e9b4f9d10 1-1052
+numpy/_core/numeric.py
+  h_a1ca0e9b4f9d10 1-2665
+numpy/_core/numeric.pyi
+  h_a1ca0e9b4f9d10 1-743
+numpy/_core/numerictypes.py
+  h_a1ca0e9b4f9d10 1-628
+numpy/_core/numerictypes.pyi
+  h_a1ca0e9b4f9d10 1-99
+numpy/_core/overrides.py
+  h_a1ca0e9b4f9d10 1-181
+numpy/_core/records.py
+  h_a1ca0e9b4f9d10 1-1089
+numpy/_core/records.pyi
+  h_a1ca0e9b4f9d10 1-329
+numpy/_core/shape_base.py
+  h_a1ca0e9b4f9d10 1-923
+numpy/_core/shape_base.pyi
+  h_a1ca0e9b4f9d10 1-123
+numpy/_core/strings.py
+  h_a1ca0e9b4f9d10 1-1410
+numpy/_core/strings.pyi
+  h_a1ca0e9b4f9d10 1-331
+numpy/_core/tests/_locales.py
+  h_a1ca0e9b4f9d10 1-74
+numpy/_core/tests/_natype.py
+  h_a1ca0e9b4f9d10 1-198
+numpy/_core/tests/data/generate_umath_validation_data.cpp
+  h_a1ca0e9b4f9d10 1-170
+numpy/_core/tests/data/umath-validation-set-README.txt
+  h_a1ca0e9b4f9d10 1-15
+numpy/_core/tests/data/umath-validation-set-arccos.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-arccosh.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-arcsin.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-arcsinh.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-arctan.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-arctanh.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-cbrt.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-cos.csv
+  h_a1ca0e9b4f9d10 1-1375
+numpy/_core/tests/data/umath-validation-set-cosh.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-exp.csv
+  h_a1ca0e9b4f9d10 1-412
+numpy/_core/tests/data/umath-validation-set-exp2.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-expm1.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-log.csv
+  h_a1ca0e9b4f9d10 1-271
+numpy/_core/tests/data/umath-validation-set-log10.csv
+  h_a1ca0e9b4f9d10 1-1629
+numpy/_core/tests/data/umath-validation-set-log1p.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-log2.csv
+  h_a1ca0e9b4f9d10 1-1629
+numpy/_core/tests/data/umath-validation-set-sin.csv
+  h_a1ca0e9b4f9d10 1-1370
+numpy/_core/tests/data/umath-validation-set-sinh.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-tan.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/data/umath-validation-set-tanh.csv
+  h_a1ca0e9b4f9d10 1-1429
+numpy/_core/tests/examples/cython/checks.pyx
+  h_a1ca0e9b4f9d10 1-268
+numpy/_core/tests/examples/cython/meson.build
+  h_a1ca0e9b4f9d10 1-37
+numpy/_core/tests/examples/cython/setup.py
+  h_a1ca0e9b4f9d10 1-29
+numpy/_core/tests/examples/limited_api/limited_api1.c
+  h_a1ca0e9b4f9d10 1-17
+numpy/_core/tests/examples/limited_api/limited_api2.pyx
+  h_a1ca0e9b4f9d10 1-11
+numpy/_core/tests/examples/limited_api/limited_api_latest.c
+  h_a1ca0e9b4f9d10 1-19
+numpy/_core/tests/examples/limited_api/meson.build
+  h_a1ca0e9b4f9d10 1-59
+numpy/_core/tests/examples/limited_api/setup.py
+  h_a1ca0e9b4f9d10 1-22
+numpy/_core/tests/test__exceptions.py
+  h_a1ca0e9b4f9d10 1-89
+numpy/_core/tests/test_abc.py
+  h_a1ca0e9b4f9d10 1-54
+numpy/_core/tests/test_api.py
+  h_a1ca0e9b4f9d10 1-585
+numpy/_core/tests/test_argparse.py
+  h_a1ca0e9b4f9d10 1-71
+numpy/_core/tests/test_array_coercion.py
+  h_a1ca0e9b4f9d10 1-898
+numpy/_core/tests/test_array_interface.py
+  h_a1ca0e9b4f9d10 1-218
+numpy/_core/tests/test_arraymethod.py
+  h_a1ca0e9b4f9d10 1-87
+numpy/_core/tests/test_arrayobject.py
+  h_a1ca0e9b4f9d10 1-33
+numpy/_core/tests/test_arrayprint.py
+  h_a1ca0e9b4f9d10 1-1191
+numpy/_core/tests/test_casting_floatingpoint_errors.py
+  h_a1ca0e9b4f9d10 1-154
+numpy/_core/tests/test_casting_unittests.py
+  h_a1ca0e9b4f9d10 1-818
+numpy/_core/tests/test_conversion_utils.py
+  h_a1ca0e9b4f9d10 1-209
+numpy/_core/tests/test_cpu_dispatcher.py
+  h_a1ca0e9b4f9d10 1-45
+numpy/_core/tests/test_cpu_features.py
+  h_a1ca0e9b4f9d10 1-407
+numpy/_core/tests/test_custom_dtypes.py
+  h_a1ca0e9b4f9d10 1-312
+numpy/_core/tests/test_cython.py
+  h_a1ca0e9b4f9d10 1-295
+numpy/_core/tests/test_datetime.py
+  h_a1ca0e9b4f9d10 1-2596
+numpy/_core/tests/test_defchararray.py
+  h_a1ca0e9b4f9d10 1-812
+numpy/_core/tests/test_deprecations.py
+  h_a1ca0e9b4f9d10 1-729
+numpy/_core/tests/test_dlpack.py
+  h_a1ca0e9b4f9d10 1-124
+numpy/_core/tests/test_dtype.py
+  h_a1ca0e9b4f9d10 1-1983
+numpy/_core/tests/test_einsum.py
+  h_a1ca0e9b4f9d10 1-1252
+numpy/_core/tests/test_errstate.py
+  h_a1ca0e9b4f9d10 1-129
+numpy/_core/tests/test_extint128.py
+  h_a1ca0e9b4f9d10 1-219
+numpy/_core/tests/test_function_base.py
+  h_a1ca0e9b4f9d10 1-482
+numpy/_core/tests/test_getlimits.py
+  h_a1ca0e9b4f9d10 1-194
+numpy/_core/tests/test_half.py
+  h_a1ca0e9b4f9d10 1-572
+numpy/_core/tests/test_hashtable.py
+  h_a1ca0e9b4f9d10 1-30
+numpy/_core/tests/test_indexerrors.py
+  h_a1ca0e9b4f9d10 1-124
+numpy/_core/tests/test_indexing.py
+  h_a1ca0e9b4f9d10 1-1440
+numpy/_core/tests/test_item_selection.py
+  h_a1ca0e9b4f9d10 1-165
+numpy/_core/tests/test_limited_api.py
+  h_a1ca0e9b4f9d10 1-80
+numpy/_core/tests/test_longdouble.py
+  h_a1ca0e9b4f9d10 1-395
+numpy/_core/tests/test_machar.py
+  h_a1ca0e9b4f9d10 1-30
+numpy/_core/tests/test_mem_overlap.py
+  h_a1ca0e9b4f9d10 1-933
+numpy/_core/tests/test_mem_policy.py
+  h_a1ca0e9b4f9d10 1-446
+numpy/_core/tests/test_memmap.py
+  h_a1ca0e9b4f9d10 1-221
+numpy/_core/tests/test_multiarray.py
+  h_a1ca0e9b4f9d10 1-10239
+numpy/_core/tests/test_nditer.py
+  h_a1ca0e9b4f9d10 1-3365
+numpy/_core/tests/test_nep50_promotions.py
+  h_a1ca0e9b4f9d10 1-342
+numpy/_core/tests/test_numeric.py
+  h_a1ca0e9b4f9d10 1-4089
+numpy/_core/tests/test_numerictypes.py
+  h_a1ca0e9b4f9d10 1-619
+numpy/_core/tests/test_overrides.py
+  h_a1ca0e9b4f9d10 1-739
+numpy/_core/tests/test_print.py
+  h_a1ca0e9b4f9d10 1-202
+numpy/_core/tests/test_protocols.py
+  h_a1ca0e9b4f9d10 1-45
+numpy/_core/tests/test_records.py
+  h_a1ca0e9b4f9d10 1-540
+numpy/_core/tests/test_regression.py
+  h_a1ca0e9b4f9d10 1-2644
+numpy/_core/tests/test_scalar_ctors.py
+  h_a1ca0e9b4f9d10 1-204
+numpy/_core/tests/test_scalar_methods.py
+  h_a1ca0e9b4f9d10 1-205
+numpy/_core/tests/test_scalarbuffer.py
+  h_a1ca0e9b4f9d10 1-153
+numpy/_core/tests/test_scalarinherit.py
+  h_a1ca0e9b4f9d10 1-98
+numpy/_core/tests/test_scalarmath.py
+  h_a1ca0e9b4f9d10 1-1155
+numpy/_core/tests/test_scalarprint.py
+  h_a1ca0e9b4f9d10 1-382
+numpy/_core/tests/test_shape_base.py
+  h_a1ca0e9b4f9d10 1-827
+numpy/_core/tests/test_simd.py
+  h_a1ca0e9b4f9d10 1-1333
+numpy/_core/tests/test_simd_module.py
+  h_a1ca0e9b4f9d10 1-101
+numpy/_core/tests/test_stringdtype.py
+  h_a1ca0e9b4f9d10 1-1694
+numpy/_core/tests/test_strings.py
+  h_a1ca0e9b4f9d10 1-926
+numpy/_core/tests/test_ufunc.py
+  h_a1ca0e9b4f9d10 1-3097
+numpy/_core/tests/test_umath.py
+  h_a1ca0e9b4f9d10 1-4814
+numpy/_core/tests/test_umath_accuracy.py
+  h_a1ca0e9b4f9d10 1-119
+numpy/_core/tests/test_umath_complex.py
+  h_a1ca0e9b4f9d10 1-622
+numpy/_core/tests/test_unicode.py
+  h_a1ca0e9b4f9d10 1-368
+numpy/_core/umath.py
+  h_a1ca0e9b4f9d10 1-39
+numpy/_distributor_init.py
+  h_a1ca0e9b4f9d10 1-15
+numpy/_expired_attrs_2_0.py
+  h_a1ca0e9b4f9d10 1-80
+numpy/_globals.py
+  h_a1ca0e9b4f9d10 1-95
+numpy/_pyinstaller/hook-numpy.py
+  h_a1ca0e9b4f9d10 1-36
+numpy/_pyinstaller/pyinstaller-smoke.py
+  h_a1ca0e9b4f9d10 1-32
+numpy/_pyinstaller/test_pyinstaller.py
+  h_a1ca0e9b4f9d10 1-35
+numpy/_pytesttester.py
+  h_a1ca0e9b4f9d10 1-199
+numpy/_pytesttester.pyi
+  h_a1ca0e9b4f9d10 1-18
+numpy/_typing/__init__.py
+  h_a1ca0e9b4f9d10 1-224
+numpy/_typing/_add_docstring.py
+  h_a1ca0e9b4f9d10 1-152
+numpy/_typing/_array_like.py
+  h_a1ca0e9b4f9d10 1-167
+numpy/_typing/_callable.pyi
+  h_a1ca0e9b4f9d10 1-336
+numpy/_typing/_char_codes.py
+  h_a1ca0e9b4f9d10 1-113
+numpy/_typing/_dtype_like.py
+  h_a1ca0e9b4f9d10 1-250
+numpy/_typing/_extended_precision.py
+  h_a1ca0e9b4f9d10 1-27
+numpy/_typing/_nbit.py
+  h_a1ca0e9b4f9d10 1-17
+numpy/_typing/_nested_sequence.py
+  h_a1ca0e9b4f9d10 1-86
+numpy/_typing/_scalars.py
+  h_a1ca0e9b4f9d10 1-30
+numpy/_typing/_shape.py
+  h_a1ca0e9b4f9d10 1-7
+numpy/_typing/_ufunc.pyi
+  h_a1ca0e9b4f9d10 1-426
+numpy/_utils/__init__.py
+  h_a1ca0e9b4f9d10 1-87
+numpy/_utils/_convertions.py
+  h_a1ca0e9b4f9d10 1-18
+numpy/_utils/_inspect.py
+  h_a1ca0e9b4f9d10 1-191
+numpy/_utils/_pep440.py
+  h_a1ca0e9b4f9d10 1-487
+numpy/char/__init__.py
+  h_a1ca0e9b4f9d10 1-2
+numpy/char/__init__.pyi
+  h_a1ca0e9b4f9d10 1-57
+numpy/compat/__init__.py
+  h_a1ca0e9b4f9d10 1-29
+numpy/compat/py3k.py
+  h_a1ca0e9b4f9d10 1-145
+numpy/conftest.py
+  h_a1ca0e9b4f9d10 1-138
+numpy/core/__init__.py
+  h_a1ca0e9b4f9d10 1-32
+numpy/core/_dtype.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/_dtype_ctypes.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/_internal.py
+  h_a1ca0e9b4f9d10 1-25
+numpy/core/_multiarray_umath.py
+  h_a1ca0e9b4f9d10 1-55
+numpy/core/_utils.py
+  h_a1ca0e9b4f9d10 1-21
+numpy/core/arrayprint.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/defchararray.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/einsumfunc.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/fromnumeric.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/function_base.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/getlimits.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/multiarray.py
+  h_a1ca0e9b4f9d10 1-24
+numpy/core/numeric.py
+  h_a1ca0e9b4f9d10 1-11
+numpy/core/numerictypes.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/overrides.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/records.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/shape_base.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/core/umath.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/ctypeslib.py
+  h_a1ca0e9b4f9d10 1-545
+numpy/ctypeslib.pyi
+  h_a1ca0e9b4f9d10 1-253
+numpy/distutils/__init__.py
+  h_a1ca0e9b4f9d10 1-64
+numpy/distutils/__init__.pyi
+  h_a1ca0e9b4f9d10 1-4
+numpy/distutils/_shell_utils.py
+  h_a1ca0e9b4f9d10 1-87
+numpy/distutils/armccompiler.py
+  h_a1ca0e9b4f9d10 1-26
+numpy/distutils/ccompiler.py
+  h_a1ca0e9b4f9d10 1-826
+numpy/distutils/ccompiler_opt.py
+  h_a1ca0e9b4f9d10 1-2668
+numpy/distutils/checks/cpu_asimd.c
+  h_a1ca0e9b4f9d10 1-27
+numpy/distutils/checks/cpu_asimddp.c
+  h_a1ca0e9b4f9d10 1-16
+numpy/distutils/checks/cpu_asimdfhm.c
+  h_a1ca0e9b4f9d10 1-19
+numpy/distutils/checks/cpu_asimdhp.c
+  h_a1ca0e9b4f9d10 1-15
+numpy/distutils/checks/cpu_avx.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_avx2.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_avx512_clx.c
+  h_a1ca0e9b4f9d10 1-22
+numpy/distutils/checks/cpu_avx512_cnl.c
+  h_a1ca0e9b4f9d10 1-24
+numpy/distutils/checks/cpu_avx512_icl.c
+  h_a1ca0e9b4f9d10 1-26
+numpy/distutils/checks/cpu_avx512_knl.c
+  h_a1ca0e9b4f9d10 1-25
+numpy/distutils/checks/cpu_avx512_knm.c
+  h_a1ca0e9b4f9d10 1-30
+numpy/distutils/checks/cpu_avx512_skx.c
+  h_a1ca0e9b4f9d10 1-26
+numpy/distutils/checks/cpu_avx512_spr.c
+  h_a1ca0e9b4f9d10 1-26
+numpy/distutils/checks/cpu_avx512cd.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_avx512f.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_f16c.c
+  h_a1ca0e9b4f9d10 1-22
+numpy/distutils/checks/cpu_fma3.c
+  h_a1ca0e9b4f9d10 1-22
+numpy/distutils/checks/cpu_fma4.c
+  h_a1ca0e9b4f9d10 1-13
+numpy/distutils/checks/cpu_neon.c
+  h_a1ca0e9b4f9d10 1-19
+numpy/distutils/checks/cpu_neon_fp16.c
+  h_a1ca0e9b4f9d10 1-11
+numpy/distutils/checks/cpu_neon_vfpv4.c
+  h_a1ca0e9b4f9d10 1-21
+numpy/distutils/checks/cpu_popcnt.c
+  h_a1ca0e9b4f9d10 1-32
+numpy/distutils/checks/cpu_sse.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_sse2.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_sse3.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_sse41.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_sse42.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_ssse3.c
+  h_a1ca0e9b4f9d10 1-20
+numpy/distutils/checks/cpu_sve.c
+  h_a1ca0e9b4f9d10 1-14
+numpy/distutils/checks/cpu_vsx.c
+  h_a1ca0e9b4f9d10 1-21
+numpy/distutils/checks/cpu_vsx2.c
+  h_a1ca0e9b4f9d10 1-13
+numpy/distutils/checks/cpu_vsx3.c
+  h_a1ca0e9b4f9d10 1-13
+numpy/distutils/checks/cpu_vsx4.c
+  h_a1ca0e9b4f9d10 1-14
+numpy/distutils/checks/cpu_vx.c
+  h_a1ca0e9b4f9d10 1-16
+numpy/distutils/checks/cpu_vxe.c
+  h_a1ca0e9b4f9d10 1-25
+numpy/distutils/checks/cpu_vxe2.c
+  h_a1ca0e9b4f9d10 1-21
+numpy/distutils/checks/cpu_xop.c
+  h_a1ca0e9b4f9d10 1-12
+numpy/distutils/checks/extra_avx512bw_mask.c
+  h_a1ca0e9b4f9d10 1-18
+numpy/distutils/checks/extra_avx512dq_mask.c
+  h_a1ca0e9b4f9d10 1-16
+numpy/distutils/checks/extra_avx512f_reduce.c
+  h_a1ca0e9b4f9d10 1-41
+numpy/distutils/checks/extra_vsx3_half_double.c
+  h_a1ca0e9b4f9d10 1-12
+numpy/distutils/checks/extra_vsx4_mma.c
+  h_a1ca0e9b4f9d10 1-21
+numpy/distutils/checks/extra_vsx_asm.c
+  h_a1ca0e9b4f9d10 1-36
+numpy/distutils/checks/test_flags.c
+  h_a1ca0e9b4f9d10 1
+numpy/distutils/command/__init__.py
+  h_a1ca0e9b4f9d10 1-41
+numpy/distutils/command/autodist.py
+  h_a1ca0e9b4f9d10 1-148
+numpy/distutils/command/bdist_rpm.py
+  h_a1ca0e9b4f9d10 1-22
+numpy/distutils/command/build.py
+  h_a1ca0e9b4f9d10 1-62
+numpy/distutils/command/build_clib.py
+  h_a1ca0e9b4f9d10 1-469
+numpy/distutils/command/build_ext.py
+  h_a1ca0e9b4f9d10 1-752
+numpy/distutils/command/build_py.py
+  h_a1ca0e9b4f9d10 1-31
+numpy/distutils/command/build_scripts.py
+  h_a1ca0e9b4f9d10 1-49
+numpy/distutils/command/build_src.py
+  h_a1ca0e9b4f9d10 1-773
+numpy/distutils/command/config.py
+  h_a1ca0e9b4f9d10 1-516
+numpy/distutils/command/config_compiler.py
+  h_a1ca0e9b4f9d10 1-126
+numpy/distutils/command/develop.py
+  h_a1ca0e9b4f9d10 1-15
+numpy/distutils/command/egg_info.py
+  h_a1ca0e9b4f9d10 1-25
+numpy/distutils/command/install.py
+  h_a1ca0e9b4f9d10 1-79
+numpy/distutils/command/install_clib.py
+  h_a1ca0e9b4f9d10 1-40
+numpy/distutils/command/install_data.py
+  h_a1ca0e9b4f9d10 1-24
+numpy/distutils/command/install_headers.py
+  h_a1ca0e9b4f9d10 1-25
+numpy/distutils/command/sdist.py
+  h_a1ca0e9b4f9d10 1-27
+numpy/distutils/conv_template.py
+  h_a1ca0e9b4f9d10 1-329
+numpy/distutils/core.py
+  h_a1ca0e9b4f9d10 1-215
+numpy/distutils/cpuinfo.py
+  h_a1ca0e9b4f9d10 1-683
+numpy/distutils/exec_command.py
+  h_a1ca0e9b4f9d10 1-315
+numpy/distutils/extension.py
+  h_a1ca0e9b4f9d10 1-107
+numpy/distutils/fcompiler/__init__.py
+  h_a1ca0e9b4f9d10 1-1035
+numpy/distutils/fcompiler/absoft.py
+  h_a1ca0e9b4f9d10 1-156
+numpy/distutils/fcompiler/arm.py
+  h_a1ca0e9b4f9d10 1-71
+numpy/distutils/fcompiler/compaq.py
+  h_a1ca0e9b4f9d10 1-120
+numpy/distutils/fcompiler/environment.py
+  h_a1ca0e9b4f9d10 1-88
+numpy/distutils/fcompiler/fujitsu.py
+  h_a1ca0e9b4f9d10 1-46
+numpy/distutils/fcompiler/g95.py
+  h_a1ca0e9b4f9d10 1-42
+numpy/distutils/fcompiler/gnu.py
+  h_a1ca0e9b4f9d10 1-555
+numpy/distutils/fcompiler/hpux.py
+  h_a1ca0e9b4f9d10 1-41
+numpy/distutils/fcompiler/ibm.py
+  h_a1ca0e9b4f9d10 1-97
+numpy/distutils/fcompiler/intel.py
+  h_a1ca0e9b4f9d10 1-211
+numpy/distutils/fcompiler/lahey.py
+  h_a1ca0e9b4f9d10 1-45
+numpy/distutils/fcompiler/mips.py
+  h_a1ca0e9b4f9d10 1-54
+numpy/distutils/fcompiler/nag.py
+  h_a1ca0e9b4f9d10 1-87
+numpy/distutils/fcompiler/none.py
+  h_a1ca0e9b4f9d10 1-28
+numpy/distutils/fcompiler/nv.py
+  h_a1ca0e9b4f9d10 1-53
+numpy/distutils/fcompiler/pathf95.py
+  h_a1ca0e9b4f9d10 1-33
+numpy/distutils/fcompiler/pg.py
+  h_a1ca0e9b4f9d10 1-128
+numpy/distutils/fcompiler/sun.py
+  h_a1ca0e9b4f9d10 1-51
+numpy/distutils/fcompiler/vast.py
+  h_a1ca0e9b4f9d10 1-52
+numpy/distutils/from_template.py
+  h_a1ca0e9b4f9d10 1-261
+numpy/distutils/fujitsuccompiler.py
+  h_a1ca0e9b4f9d10 1-28
+numpy/distutils/intelccompiler.py
+  h_a1ca0e9b4f9d10 1-111
+numpy/distutils/lib2def.py
+  h_a1ca0e9b4f9d10 1-116
+numpy/distutils/line_endings.py
+  h_a1ca0e9b4f9d10 1-77
+numpy/distutils/log.py
+  h_a1ca0e9b4f9d10 1-111
+numpy/distutils/mingw/gfortran_vs2003_hack.c
+  h_a1ca0e9b4f9d10 1-6
+numpy/distutils/mingw32ccompiler.py
+  h_a1ca0e9b4f9d10 1-591
+numpy/distutils/misc_util.py
+  h_a1ca0e9b4f9d10 1-2493
+numpy/distutils/msvc9compiler.py
+  h_a1ca0e9b4f9d10 1-63
+numpy/distutils/msvccompiler.py
+  h_a1ca0e9b4f9d10 1-76
+numpy/distutils/npy_pkg_config.py
+  h_a1ca0e9b4f9d10 1-441
+numpy/distutils/numpy_distribution.py
+  h_a1ca0e9b4f9d10 1-17
+numpy/distutils/pathccompiler.py
+  h_a1ca0e9b4f9d10 1-21
+numpy/distutils/system_info.py
+  h_a1ca0e9b4f9d10 1-3268
+numpy/distutils/tests/test_build_ext.py
+  h_a1ca0e9b4f9d10 1-74
+numpy/distutils/tests/test_ccompiler_opt.py
+  h_a1ca0e9b4f9d10 1-808
+numpy/distutils/tests/test_ccompiler_opt_conf.py
+  h_a1ca0e9b4f9d10 1-176
+numpy/distutils/tests/test_exec_command.py
+  h_a1ca0e9b4f9d10 1-217
+numpy/distutils/tests/test_fcompiler.py
+  h_a1ca0e9b4f9d10 1-43
+numpy/distutils/tests/test_fcompiler_gnu.py
+  h_a1ca0e9b4f9d10 1-55
+numpy/distutils/tests/test_fcompiler_intel.py
+  h_a1ca0e9b4f9d10 1-30
+numpy/distutils/tests/test_fcompiler_nagfor.py
+  h_a1ca0e9b4f9d10 1-22
+numpy/distutils/tests/test_from_template.py
+  h_a1ca0e9b4f9d10 1-44
+numpy/distutils/tests/test_log.py
+  h_a1ca0e9b4f9d10 1-34
+numpy/distutils/tests/test_mingw32ccompiler.py
+  h_a1ca0e9b4f9d10 1-42
+numpy/distutils/tests/test_misc_util.py
+  h_a1ca0e9b4f9d10 1-82
+numpy/distutils/tests/test_npy_pkg_config.py
+  h_a1ca0e9b4f9d10 1-84
+numpy/distutils/tests/test_shell_utils.py
+  h_a1ca0e9b4f9d10 1-79
+numpy/distutils/tests/test_system_info.py
+  h_a1ca0e9b4f9d10 1-334
+numpy/distutils/tests/utilities.py
+  h_a1ca0e9b4f9d10 1-90
+numpy/distutils/unixccompiler.py
+  h_a1ca0e9b4f9d10 1-141
+numpy/doc/ufuncs.py
+  h_a1ca0e9b4f9d10 1-137
+numpy/dtypes.py
+  h_a1ca0e9b4f9d10 1-41
+numpy/dtypes.pyi
+  h_a1ca0e9b4f9d10 1-43
+numpy/exceptions.py
+  h_a1ca0e9b4f9d10 1-243
+numpy/exceptions.pyi
+  h_a1ca0e9b4f9d10 1-19
+numpy/f2py/__init__.py
+  h_a1ca0e9b4f9d10 1-88
+numpy/f2py/__init__.pyi
+  h_a1ca0e9b4f9d10 1-42
+numpy/f2py/__main__.py
+  h_a1ca0e9b4f9d10 1-5
+numpy/f2py/__version__.py
+  h_a1ca0e9b4f9d10 1
+numpy/f2py/_backends/__init__.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/f2py/_backends/_backend.py
+  h_a1ca0e9b4f9d10 1-46
+numpy/f2py/_backends/_distutils.py
+  h_a1ca0e9b4f9d10 1-75
+numpy/f2py/_backends/_meson.py
+  h_a1ca0e9b4f9d10 1-234
+numpy/f2py/_backends/meson.build.template
+  h_a1ca0e9b4f9d10 1-55
+numpy/f2py/_isocbind.py
+  h_a1ca0e9b4f9d10 1-62
+numpy/f2py/_src_pyf.py
+  h_a1ca0e9b4f9d10 1-239
+numpy/f2py/auxfuncs.py
+  h_a1ca0e9b4f9d10 1-988
+numpy/f2py/capi_maps.py
+  h_a1ca0e9b4f9d10 1-819
+numpy/f2py/cb_rules.py
+  h_a1ca0e9b4f9d10 1-644
+numpy/f2py/cfuncs.py
+  h_a1ca0e9b4f9d10 1-1545
+numpy/f2py/common_rules.py
+  h_a1ca0e9b4f9d10 1-146
+numpy/f2py/crackfortran.py
+  h_a1ca0e9b4f9d10 1-3755
+numpy/f2py/diagnose.py
+  h_a1ca0e9b4f9d10 1-154
+numpy/f2py/f2py2e.py
+  h_a1ca0e9b4f9d10 1-772
+numpy/f2py/f90mod_rules.py
+  h_a1ca0e9b4f9d10 1-267
+numpy/f2py/func2subr.py
+  h_a1ca0e9b4f9d10 1-323
+numpy/f2py/rules.py
+  h_a1ca0e9b4f9d10 1-1568
+numpy/f2py/setup.cfg
+  h_a1ca0e9b4f9d10 1-3
+numpy/f2py/src/fortranobject.c
+  h_a1ca0e9b4f9d10 1-1423
+numpy/f2py/src/fortranobject.h
+  h_a1ca0e9b4f9d10 1-173
+numpy/f2py/symbolic.py
+  h_a1ca0e9b4f9d10 1-1517
+numpy/f2py/tests/__init__.py
+  h_a1ca0e9b4f9d10 1-8
+numpy/f2py/tests/src/abstract_interface/foo.f90
+  h_a1ca0e9b4f9d10 1-34
+numpy/f2py/tests/src/abstract_interface/gh18403_mod.f90
+  h_a1ca0e9b4f9d10 1-6
+numpy/f2py/tests/src/array_from_pyobj/wrapmodule.c
+  h_a1ca0e9b4f9d10 1-230
+numpy/f2py/tests/src/assumed_shape/.f2py_f2cmap
+  h_a1ca0e9b4f9d10 1
+numpy/f2py/tests/src/assumed_shape/foo_free.f90
+  h_a1ca0e9b4f9d10 1-34
+numpy/f2py/tests/src/assumed_shape/foo_mod.f90
+  h_a1ca0e9b4f9d10 1-41
+numpy/f2py/tests/src/assumed_shape/foo_use.f90
+  h_a1ca0e9b4f9d10 1-19
+numpy/f2py/tests/src/assumed_shape/precision.f90
+  h_a1ca0e9b4f9d10 1-4
+numpy/f2py/tests/src/block_docstring/foo.f
+  h_a1ca0e9b4f9d10 1-6
+numpy/f2py/tests/src/callback/foo.f
+  h_a1ca0e9b4f9d10 1-62
+numpy/f2py/tests/src/callback/gh17797.f90
+  h_a1ca0e9b4f9d10 1-7
+numpy/f2py/tests/src/callback/gh18335.f90
+  h_a1ca0e9b4f9d10 1-17
+numpy/f2py/tests/src/callback/gh25211.f
+  h_a1ca0e9b4f9d10 1-10
+numpy/f2py/tests/src/callback/gh25211.pyf
+  h_a1ca0e9b4f9d10 1-18
+numpy/f2py/tests/src/cli/gh_22819.pyf
+  h_a1ca0e9b4f9d10 1-6
+numpy/f2py/tests/src/cli/hi77.f
+  h_a1ca0e9b4f9d10 1-3
+numpy/f2py/tests/src/cli/hiworld.f90
+  h_a1ca0e9b4f9d10 1-3
+numpy/f2py/tests/src/common/block.f
+  h_a1ca0e9b4f9d10 1-11
+numpy/f2py/tests/src/common/gh19161.f90
+  h_a1ca0e9b4f9d10 1-10
+numpy/f2py/tests/src/crackfortran/accesstype.f90
+  h_a1ca0e9b4f9d10 1-13
+numpy/f2py/tests/src/crackfortran/data_common.f
+  h_a1ca0e9b4f9d10 1-8
+numpy/f2py/tests/src/crackfortran/data_multiplier.f
+  h_a1ca0e9b4f9d10 1-5
+numpy/f2py/tests/src/crackfortran/data_stmts.f90
+  h_a1ca0e9b4f9d10 1-20
+numpy/f2py/tests/src/crackfortran/data_with_comments.f
+  h_a1ca0e9b4f9d10 1-8
+numpy/f2py/tests/src/crackfortran/foo_deps.f90
+  h_a1ca0e9b4f9d10 1-6
+numpy/f2py/tests/src/crackfortran/gh15035.f
+  h_a1ca0e9b4f9d10 1-16
+numpy/f2py/tests/src/crackfortran/gh17859.f
+  h_a1ca0e9b4f9d10 1-12
+numpy/f2py/tests/src/crackfortran/gh22648.pyf
+  h_a1ca0e9b4f9d10 1-7
+numpy/f2py/tests/src/crackfortran/gh23533.f
+  h_a1ca0e9b4f9d10 1-5
+numpy/f2py/tests/src/crackfortran/gh23598.f90
+  h_a1ca0e9b4f9d10 1-4
+numpy/f2py/tests/src/crackfortran/gh23598Warn.f90
+  h_a1ca0e9b4f9d10 1-11
+numpy/f2py/tests/src/crackfortran/gh23879.f90
+  h_a1ca0e9b4f9d10 1-20
+numpy/f2py/tests/src/crackfortran/gh2848.f90
+  h_a1ca0e9b4f9d10 1-13
+numpy/f2py/tests/src/crackfortran/operators.f90
+  h_a1ca0e9b4f9d10 1-49
+numpy/f2py/tests/src/crackfortran/privatemod.f90
+  h_a1ca0e9b4f9d10 1-11
+numpy/f2py/tests/src/crackfortran/publicmod.f90
+  h_a1ca0e9b4f9d10 1-10
+numpy/f2py/tests/src/crackfortran/pubprivmod.f90
+  h_a1ca0e9b4f9d10 1-10
+numpy/f2py/tests/src/crackfortran/unicode_comment.f90
+  h_a1ca0e9b4f9d10 1-4
+numpy/f2py/tests/src/f2cmap/.f2py_f2cmap
+  h_a1ca0e9b4f9d10 1
+numpy/f2py/tests/src/f2cmap/isoFortranEnvMap.f90
+  h_a1ca0e9b4f9d10 1-9
+numpy/f2py/tests/src/isocintrin/isoCtests.f90
+  h_a1ca0e9b4f9d10 1-34
+numpy/f2py/tests/src/kind/foo.f90
+  h_a1ca0e9b4f9d10 1-20
+numpy/f2py/tests/src/mixed/foo.f
+  h_a1ca0e9b4f9d10 1-5
+numpy/f2py/tests/src/mixed/foo_fixed.f90
+  h_a1ca0e9b4f9d10 1-8
+numpy/f2py/tests/src/mixed/foo_free.f90
+  h_a1ca0e9b4f9d10 1-8
+numpy/f2py/tests/src/modules/gh25337/data.f90
+  h_a1ca0e9b4f9d10 1-8
+numpy/f2py/tests/src/modules/gh25337/use_data.f90
+  h_a1ca0e9b4f9d10 1-6
+numpy/f2py/tests/src/modules/module_data_docstring.f90
+  h_a1ca0e9b4f9d10 1-12
+numpy/f2py/tests/src/modules/use_modules.f90
+  h_a1ca0e9b4f9d10 1-20
+numpy/f2py/tests/src/negative_bounds/issue_20853.f90
+  h_a1ca0e9b4f9d10 1-7
+numpy/f2py/tests/src/parameter/constant_array.f90
+  h_a1ca0e9b4f9d10 1-45
+numpy/f2py/tests/src/parameter/constant_both.f90
+  h_a1ca0e9b4f9d10 1-57
+numpy/f2py/tests/src/parameter/constant_compound.f90
+  h_a1ca0e9b4f9d10 1-15
+numpy/f2py/tests/src/parameter/constant_integer.f90
+  h_a1ca0e9b4f9d10 1-22
+numpy/f2py/tests/src/parameter/constant_non_compound.f90
+  h_a1ca0e9b4f9d10 1-23
+numpy/f2py/tests/src/parameter/constant_real.f90
+  h_a1ca0e9b4f9d10 1-23
+numpy/f2py/tests/src/quoted_character/foo.f
+  h_a1ca0e9b4f9d10 1-14
+numpy/f2py/tests/src/regression/AB.inc
+  h_a1ca0e9b4f9d10 1
+numpy/f2py/tests/src/regression/f77comments.f
+  h_a1ca0e9b4f9d10 1-26
+numpy/f2py/tests/src/regression/f77fixedform.f95
+  h_a1ca0e9b4f9d10 1-5
+numpy/f2py/tests/src/regression/f90continuation.f90
+  h_a1ca0e9b4f9d10 1-9
+numpy/f2py/tests/src/regression/incfile.f90
+  h_a1ca0e9b4f9d10 1-5
+numpy/f2py/tests/src/regression/inout.f90
+  h_a1ca0e9b4f9d10 1-9
+numpy/f2py/tests/src/return_character/foo77.f
+  h_a1ca0e9b4f9d10 1-45
+numpy/f2py/tests/src/return_character/foo90.f90
+  h_a1ca0e9b4f9d10 1-48
+numpy/f2py/tests/src/return_complex/foo77.f
+  h_a1ca0e9b4f9d10 1-45
+numpy/f2py/tests/src/return_complex/foo90.f90
+  h_a1ca0e9b4f9d10 1-48
+numpy/f2py/tests/src/return_integer/foo77.f
+  h_a1ca0e9b4f9d10 1-56
+numpy/f2py/tests/src/return_integer/foo90.f90
+  h_a1ca0e9b4f9d10 1-59
+numpy/f2py/tests/src/return_logical/foo77.f
+  h_a1ca0e9b4f9d10 1-56
+numpy/f2py/tests/src/return_logical/foo90.f90
+  h_a1ca0e9b4f9d10 1-59
+numpy/f2py/tests/src/return_real/foo77.f
+  h_a1ca0e9b4f9d10 1-45
+numpy/f2py/tests/src/return_real/foo90.f90
+  h_a1ca0e9b4f9d10 1-48
+numpy/f2py/tests/src/size/foo.f90
+  h_a1ca0e9b4f9d10 1-44
+numpy/f2py/tests/src/string/char.f90
+  h_a1ca0e9b4f9d10 1-29
+numpy/f2py/tests/src/string/fixed_string.f90
+  h_a1ca0e9b4f9d10 1-34
+numpy/f2py/tests/src/string/gh24008.f
+  h_a1ca0e9b4f9d10 1-8
+numpy/f2py/tests/src/string/gh24662.f90
+  h_a1ca0e9b4f9d10 1-7
+numpy/f2py/tests/src/string/gh25286.f90
+  h_a1ca0e9b4f9d10 1-14
+numpy/f2py/tests/src/string/gh25286.pyf
+  h_a1ca0e9b4f9d10 1-12
+numpy/f2py/tests/src/string/gh25286_bc.pyf
+  h_a1ca0e9b4f9d10 1-12
+numpy/f2py/tests/src/string/scalar_string.f90
+  h_a1ca0e9b4f9d10 1-9
+numpy/f2py/tests/src/string/string.f
+  h_a1ca0e9b4f9d10 1-12
+numpy/f2py/tests/src/value_attrspec/gh21665.f90
+  h_a1ca0e9b4f9d10 1-9
+numpy/f2py/tests/test_abstract_interface.py
+  h_a1ca0e9b4f9d10 1-26
+numpy/f2py/tests/test_array_from_pyobj.py
+  h_a1ca0e9b4f9d10 1-682
+numpy/f2py/tests/test_assumed_shape.py
+  h_a1ca0e9b4f9d10 1-49
+numpy/f2py/tests/test_block_docstring.py
+  h_a1ca0e9b4f9d10 1-18
+numpy/f2py/tests/test_callback.py
+  h_a1ca0e9b4f9d10 1-246
+numpy/f2py/tests/test_character.py
+  h_a1ca0e9b4f9d10 1-639
+numpy/f2py/tests/test_common.py
+  h_a1ca0e9b4f9d10 1-20
+numpy/f2py/tests/test_crackfortran.py
+  h_a1ca0e9b4f9d10 1-407
+numpy/f2py/tests/test_data.py
+  h_a1ca0e9b4f9d10 1-71
+numpy/f2py/tests/test_docs.py
+  h_a1ca0e9b4f9d10 1-59
+numpy/f2py/tests/test_f2cmap.py
+  h_a1ca0e9b4f9d10 1-15
+numpy/f2py/tests/test_f2py2e.py
+  h_a1ca0e9b4f9d10 1-896
+numpy/f2py/tests/test_isoc.py
+  h_a1ca0e9b4f9d10 1-53
+numpy/f2py/tests/test_kind.py
+  h_a1ca0e9b4f9d10 1-50
+numpy/f2py/tests/test_mixed.py
+  h_a1ca0e9b4f9d10 1-34
+numpy/f2py/tests/test_modules.py
+  h_a1ca0e9b4f9d10 1-50
+numpy/f2py/tests/test_parameter.py
+  h_a1ca0e9b4f9d10 1-131
+numpy/f2py/tests/test_pyf_src.py
+  h_a1ca0e9b4f9d10 1-44
+numpy/f2py/tests/test_quoted_character.py
+  h_a1ca0e9b4f9d10 1-17
+numpy/f2py/tests/test_regression.py
+  h_a1ca0e9b4f9d10 1-141
+numpy/f2py/tests/test_return_character.py
+  h_a1ca0e9b4f9d10 1-46
+numpy/f2py/tests/test_return_complex.py
+  h_a1ca0e9b4f9d10 1-66
+numpy/f2py/tests/test_return_integer.py
+  h_a1ca0e9b4f9d10 1-54
+numpy/f2py/tests/test_return_logical.py
+  h_a1ca0e9b4f9d10 1-64
+numpy/f2py/tests/test_return_real.py
+  h_a1ca0e9b4f9d10 1-108
+numpy/f2py/tests/test_semicolon_split.py
+  h_a1ca0e9b4f9d10 1-75
+numpy/f2py/tests/test_size.py
+  h_a1ca0e9b4f9d10 1-45
+numpy/f2py/tests/test_string.py
+  h_a1ca0e9b4f9d10 1-100
+numpy/f2py/tests/test_symbolic.py
+  h_a1ca0e9b4f9d10 1-494
+numpy/f2py/tests/test_value_attrspec.py
+  h_a1ca0e9b4f9d10 1-15
+numpy/f2py/tests/util.py
+  h_a1ca0e9b4f9d10 1-431
+numpy/f2py/use_rules.py
+  h_a1ca0e9b4f9d10 1-106
+numpy/fft/__init__.py
+  h_a1ca0e9b4f9d10 1-215
+numpy/fft/__init__.pyi
+  h_a1ca0e9b4f9d10 1-28
+numpy/fft/_helper.py
+  h_a1ca0e9b4f9d10 1-231
+numpy/fft/_helper.pyi
+  h_a1ca0e9b4f9d10 1-51
+numpy/fft/_pocketfft.py
+  h_a1ca0e9b4f9d10 1-1701
+numpy/fft/_pocketfft.pyi
+  h_a1ca0e9b4f9d10 1-122
+numpy/fft/helper.py
+  h_a1ca0e9b4f9d10 1-16
+numpy/fft/tests/test_helper.py
+  h_a1ca0e9b4f9d10 1-167
+numpy/fft/tests/test_pocketfft.py
+  h_a1ca0e9b4f9d10 1-581
+numpy/lib/__init__.py
+  h_a1ca0e9b4f9d10 1-89
+numpy/lib/__init__.pyi
+  h_a1ca0e9b4f9d10 1-41
+numpy/lib/_array_utils_impl.py
+  h_a1ca0e9b4f9d10 1-61
+numpy/lib/_array_utils_impl.pyi
+  h_a1ca0e9b4f9d10 1-25
+numpy/lib/_arraypad_impl.py
+  h_a1ca0e9b4f9d10 1-894
+numpy/lib/_arraypad_impl.pyi
+  h_a1ca0e9b4f9d10 1-85
+numpy/lib/_arraysetops_impl.py
+  h_a1ca0e9b4f9d10 1-1186
+numpy/lib/_arraysetops_impl.pyi
+  h_a1ca0e9b4f9d10 1-399
+numpy/lib/_arrayterator_impl.py
+  h_a1ca0e9b4f9d10 1-221
+numpy/lib/_arrayterator_impl.pyi
+  h_a1ca0e9b4f9d10 1-48
+numpy/lib/_datasource.py
+  h_a1ca0e9b4f9d10 1-703
+numpy/lib/_function_base_impl.py
+  h_a1ca0e9b4f9d10 1-5936
+numpy/lib/_function_base_impl.pyi
+  h_a1ca0e9b4f9d10 1-700
+numpy/lib/_histograms_impl.py
+  h_a1ca0e9b4f9d10 1-1082
+numpy/lib/_histograms_impl.pyi
+  h_a1ca0e9b4f9d10 1-47
+numpy/lib/_index_tricks_impl.py
+  h_a1ca0e9b4f9d10 1-1059
+numpy/lib/_index_tricks_impl.pyi
+  h_a1ca0e9b4f9d10 1-154
+numpy/lib/_iotools.py
+  h_a1ca0e9b4f9d10 1-897
+numpy/lib/_nanfunctions_impl.py
+  h_a1ca0e9b4f9d10 1-2044
+numpy/lib/_nanfunctions_impl.pyi
+  h_a1ca0e9b4f9d10 1-38
+numpy/lib/_npyio_impl.py
+  h_a1ca0e9b4f9d10 1-2594
+numpy/lib/_npyio_impl.pyi
+  h_a1ca0e9b4f9d10 1-348
+numpy/lib/_polynomial_impl.py
+  h_a1ca0e9b4f9d10 1-1442
+numpy/lib/_polynomial_impl.pyi
+  h_a1ca0e9b4f9d10 1-302
+numpy/lib/_scimath_impl.py
+  h_a1ca0e9b4f9d10 1-636
+numpy/lib/_scimath_impl.pyi
+  h_a1ca0e9b4f9d10 1-94
+numpy/lib/_shape_base_impl.py
+  h_a1ca0e9b4f9d10 1-1286
+numpy/lib/_shape_base_impl.pyi
+  h_a1ca0e9b4f9d10 1-202
+numpy/lib/_stride_tricks_impl.py
+  h_a1ca0e9b4f9d10 1-558
+numpy/lib/_stride_tricks_impl.pyi
+  h_a1ca0e9b4f9d10 1-80
+numpy/lib/_twodim_base_impl.py
+  h_a1ca0e9b4f9d10 1-1188
+numpy/lib/_twodim_base_impl.pyi
+  h_a1ca0e9b4f9d10 1-243
+numpy/lib/_type_check_impl.py
+  h_a1ca0e9b4f9d10 1-699
+numpy/lib/_type_check_impl.pyi
+  h_a1ca0e9b4f9d10 1-204
+numpy/lib/_ufunclike_impl.py
+  h_a1ca0e9b4f9d10 1-206
+numpy/lib/_ufunclike_impl.pyi
+  h_a1ca0e9b4f9d10 1-67
+numpy/lib/_user_array_impl.py
+  h_a1ca0e9b4f9d10 1-289
+numpy/lib/_utils_impl.py
+  h_a1ca0e9b4f9d10 1-771
+numpy/lib/_utils_impl.pyi
+  h_a1ca0e9b4f9d10 1-33
+numpy/lib/_version.py
+  h_a1ca0e9b4f9d10 1-155
+numpy/lib/_version.pyi
+  h_a1ca0e9b4f9d10 1-17
+numpy/lib/array_utils.py
+  h_a1ca0e9b4f9d10 1-7
+numpy/lib/array_utils.pyi
+  h_a1ca0e9b4f9d10 1-6
+numpy/lib/format.py
+  h_a1ca0e9b4f9d10 1-1015
+numpy/lib/format.pyi
+  h_a1ca0e9b4f9d10 1-22
+numpy/lib/introspect.py
+  h_a1ca0e9b4f9d10 1-95
+numpy/lib/mixins.py
+  h_a1ca0e9b4f9d10 1-183
+numpy/lib/mixins.pyi
+  h_a1ca0e9b4f9d10 1-74
+numpy/lib/npyio.py
+  h_a1ca0e9b4f9d10 1-3
+numpy/lib/npyio.pyi
+  h_a1ca0e9b4f9d10 1-4
+numpy/lib/recfunctions.py
+  h_a1ca0e9b4f9d10 1-1674
+numpy/lib/scimath.py
+  h_a1ca0e9b4f9d10 1-4
+numpy/lib/scimath.pyi
+  h_a1ca0e9b4f9d10 1-12
+numpy/lib/stride_tricks.py
+  h_a1ca0e9b4f9d10 1-3
+numpy/lib/stride_tricks.pyi
+  h_a1ca0e9b4f9d10 1-4
+numpy/lib/tests/test__datasource.py
+  h_a1ca0e9b4f9d10 1-350
+numpy/lib/tests/test__iotools.py
+  h_a1ca0e9b4f9d10 1-353
+numpy/lib/tests/test__version.py
+  h_a1ca0e9b4f9d10 1-64
+numpy/lib/tests/test_array_utils.py
+  h_a1ca0e9b4f9d10 1-33
+numpy/lib/tests/test_arraypad.py
+  h_a1ca0e9b4f9d10 1-1416
+numpy/lib/tests/test_arraysetops.py
+  h_a1ca0e9b4f9d10 1-985
+numpy/lib/tests/test_arrayterator.py
+  h_a1ca0e9b4f9d10 1-46
+numpy/lib/tests/test_format.py
+  h_a1ca0e9b4f9d10 1-1027
+numpy/lib/tests/test_function_base.py
+  h_a1ca0e9b4f9d10 1-4378
+numpy/lib/tests/test_histograms.py
+  h_a1ca0e9b4f9d10 1-813
+numpy/lib/tests/test_index_tricks.py
+  h_a1ca0e9b4f9d10 1-553
+numpy/lib/tests/test_io.py
+  h_a1ca0e9b4f9d10 1-2801
+numpy/lib/tests/test_loadtxt.py
+  h_a1ca0e9b4f9d10 1-1075
+numpy/lib/tests/test_mixins.py
+  h_a1ca0e9b4f9d10 1-216
+numpy/lib/tests/test_nanfunctions.py
+  h_a1ca0e9b4f9d10 1-1418
+numpy/lib/tests/test_packbits.py
+  h_a1ca0e9b4f9d10 1-376
+numpy/lib/tests/test_polynomial.py
+  h_a1ca0e9b4f9d10 1-303
+numpy/lib/tests/test_recfunctions.py
+  h_a1ca0e9b4f9d10 1-1043
+numpy/lib/tests/test_regression.py
+  h_a1ca0e9b4f9d10 1-228
+numpy/lib/tests/test_shape_base.py
+  h_a1ca0e9b4f9d10 1-788
+numpy/lib/tests/test_stride_tricks.py
+  h_a1ca0e9b4f9d10 1-645
+numpy/lib/tests/test_twodim_base.py
+  h_a1ca0e9b4f9d10 1-541
+numpy/lib/tests/test_type_check.py
+  h_a1ca0e9b4f9d10 1-465
+numpy/lib/tests/test_ufunclike.py
+  h_a1ca0e9b4f9d10 1-100
+numpy/lib/tests/test_utils.py
+  h_a1ca0e9b4f9d10 1-80
+numpy/lib/user_array.py
+  h_a1ca0e9b4f9d10 1
+numpy/linalg/__init__.py
+  h_a1ca0e9b4f9d10 1-95
+numpy/linalg/__init__.pyi
+  h_a1ca0e9b4f9d10 1-44
+numpy/linalg/_linalg.py
+  h_a1ca0e9b4f9d10 1-3397
+numpy/linalg/_linalg.pyi
+  h_a1ca0e9b4f9d10 1-426
+numpy/linalg/linalg.py
+  h_a1ca0e9b4f9d10 1-16
+numpy/linalg/tests/test_deprecations.py
+  h_a1ca0e9b4f9d10 1-20
+numpy/linalg/tests/test_linalg.py
+  h_a1ca0e9b4f9d10 1-2383
+numpy/linalg/tests/test_regression.py
+  h_a1ca0e9b4f9d10 1-178
+numpy/ma/API_CHANGES.txt
+  h_a1ca0e9b4f9d10 1-135
+numpy/ma/LICENSE
+  h_a1ca0e9b4f9d10 1-24
+numpy/ma/README.rst
+  h_a1ca0e9b4f9d10 1-236
+numpy/ma/__init__.py
+  h_a1ca0e9b4f9d10 1-54
+numpy/ma/__init__.pyi
+  h_a1ca0e9b4f9d10 1-233
+numpy/ma/core.py
+  h_a1ca0e9b4f9d10 1-8703
+numpy/ma/core.pyi
+  h_a1ca0e9b4f9d10 1-469
+numpy/ma/extras.py
+  h_a1ca0e9b4f9d10 1-2311
+numpy/ma/extras.pyi
+  h_a1ca0e9b4f9d10 1-86
+numpy/ma/mrecords.py
+  h_a1ca0e9b4f9d10 1-782
+numpy/ma/mrecords.pyi
+  h_a1ca0e9b4f9d10 1-90
+numpy/ma/tests/test_arrayobject.py
+  h_a1ca0e9b4f9d10 1-40
+numpy/ma/tests/test_core.py
+  h_a1ca0e9b4f9d10 1-5702
+numpy/ma/tests/test_deprecations.py
+  h_a1ca0e9b4f9d10 1-84
+numpy/ma/tests/test_extras.py
+  h_a1ca0e9b4f9d10 1-1921
+numpy/ma/tests/test_mrecords.py
+  h_a1ca0e9b4f9d10 1-493
+numpy/ma/tests/test_old_ma.py
+  h_a1ca0e9b4f9d10 1-876
+numpy/ma/tests/test_regression.py
+  h_a1ca0e9b4f9d10 1-97
+numpy/ma/tests/test_subclassing.py
+  h_a1ca0e9b4f9d10 1-460
+numpy/ma/testutils.py
+  h_a1ca0e9b4f9d10 1-292
+numpy/ma/timer_comparison.py
+  h_a1ca0e9b4f9d10 1-442
+numpy/matlib.py
+  h_a1ca0e9b4f9d10 1-381
+numpy/matrixlib/__init__.py
+  h_a1ca0e9b4f9d10 1-11
+numpy/matrixlib/__init__.pyi
+  h_a1ca0e9b4f9d10 1-14
+numpy/matrixlib/defmatrix.py
+  h_a1ca0e9b4f9d10 1-1114
+numpy/matrixlib/defmatrix.pyi
+  h_a1ca0e9b4f9d10 1-16
+numpy/matrixlib/tests/test_defmatrix.py
+  h_a1ca0e9b4f9d10 1-453
+numpy/matrixlib/tests/test_interaction.py
+  h_a1ca0e9b4f9d10 1-354
+numpy/matrixlib/tests/test_masked_matrix.py
+  h_a1ca0e9b4f9d10 1-232
+numpy/matrixlib/tests/test_matrix_linalg.py
+  h_a1ca0e9b4f9d10 1-93
+numpy/matrixlib/tests/test_multiarray.py
+  h_a1ca0e9b4f9d10 1-16
+numpy/matrixlib/tests/test_numeric.py
+  h_a1ca0e9b4f9d10 1-17
+numpy/matrixlib/tests/test_regression.py
+  h_a1ca0e9b4f9d10 1-31
+numpy/polynomial/__init__.py
+  h_a1ca0e9b4f9d10 1-185
+numpy/polynomial/__init__.pyi
+  h_a1ca0e9b4f9d10 1-21
+numpy/polynomial/_polybase.py
+  h_a1ca0e9b4f9d10 1-1220
+numpy/polynomial/_polybase.pyi
+  h_a1ca0e9b4f9d10 1-71
+numpy/polynomial/chebyshev.py
+  h_a1ca0e9b4f9d10 1-2082
+numpy/polynomial/chebyshev.pyi
+  h_a1ca0e9b4f9d10 1-52
+numpy/polynomial/hermite.py
+  h_a1ca0e9b4f9d10 1-1788
+numpy/polynomial/hermite.pyi
+  h_a1ca0e9b4f9d10 1-47
+numpy/polynomial/hermite_e.py
+  h_a1ca0e9b4f9d10 1-1696
+numpy/polynomial/hermite_e.pyi
+  h_a1ca0e9b4f9d10 1-47
+numpy/polynomial/laguerre.py
+  h_a1ca0e9b4f9d10 1-1720
+numpy/polynomial/laguerre.pyi
+  h_a1ca0e9b4f9d10 1-47
+numpy/polynomial/legendre.py
+  h_a1ca0e9b4f9d10 1-1665
+numpy/polynomial/legendre.pyi
+  h_a1ca0e9b4f9d10 1-47
+numpy/polynomial/polynomial.py
+  h_a1ca0e9b4f9d10 1-1655
+numpy/polynomial/polynomial.pyi
+  h_a1ca0e9b4f9d10 1-42
+numpy/polynomial/polyutils.py
+  h_a1ca0e9b4f9d10 1-753
+numpy/polynomial/polyutils.pyi
+  h_a1ca0e9b4f9d10 1-9
+numpy/polynomial/tests/test_chebyshev.py
+  h_a1ca0e9b4f9d10 1-619
+numpy/polynomial/tests/test_classes.py
+  h_a1ca0e9b4f9d10 1-607
+numpy/polynomial/tests/test_hermite.py
+  h_a1ca0e9b4f9d10 1-555
+numpy/polynomial/tests/test_hermite_e.py
+  h_a1ca0e9b4f9d10 1-556
+numpy/polynomial/tests/test_laguerre.py
+  h_a1ca0e9b4f9d10 1-537
+numpy/polynomial/tests/test_legendre.py
+  h_a1ca0e9b4f9d10 1-568
+numpy/polynomial/tests/test_polynomial.py
+  h_a1ca0e9b4f9d10 1-629
+numpy/polynomial/tests/test_polyutils.py
+  h_a1ca0e9b4f9d10 1-125
+numpy/polynomial/tests/test_printing.py
+  h_a1ca0e9b4f9d10 1-552
+numpy/polynomial/tests/test_symbol.py
+  h_a1ca0e9b4f9d10 1-216
+numpy/random/LICENSE.md
+  h_a1ca0e9b4f9d10 1-71
+numpy/random/__init__.pxd
+  h_a1ca0e9b4f9d10 1-14
+numpy/random/__init__.py
+  h_a1ca0e9b4f9d10 1-215
+numpy/random/__init__.pyi
+  h_a1ca0e9b4f9d10 1-71
+numpy/random/_bounded_integers.pxd
+  h_a1ca0e9b4f9d10 1-29
+numpy/random/_common.pxd
+  h_a1ca0e9b4f9d10 1-107
+numpy/random/_examples/cffi/extending.py
+  h_a1ca0e9b4f9d10 1-40
+numpy/random/_examples/cffi/parse.py
+  h_a1ca0e9b4f9d10 1-54
+numpy/random/_examples/cython/extending.pyx
+  h_a1ca0e9b4f9d10 1-78
+numpy/random/_examples/cython/extending_distributions.pyx
+  h_a1ca0e9b4f9d10 1-117
+numpy/random/_examples/cython/meson.build
+  h_a1ca0e9b4f9d10 1-46
+numpy/random/_examples/numba/extending.py
+  h_a1ca0e9b4f9d10 1-84
+numpy/random/_examples/numba/extending_distributions.py
+  h_a1ca0e9b4f9d10 1-67
+numpy/random/_generator.pyi
+  h_a1ca0e9b4f9d10 1-784
+numpy/random/_mt19937.pyi
+  h_a1ca0e9b4f9d10 1-23
+numpy/random/_pcg64.pyi
+  h_a1ca0e9b4f9d10 1-42
+numpy/random/_philox.pyi
+  h_a1ca0e9b4f9d10 1-37
+numpy/random/_pickle.py
+  h_a1ca0e9b4f9d10 1-91
+numpy/random/_sfc64.pyi
+  h_a1ca0e9b4f9d10 1-26
+numpy/random/bit_generator.pxd
+  h_a1ca0e9b4f9d10 1-35
+numpy/random/bit_generator.pyi
+  h_a1ca0e9b4f9d10 1-124
+numpy/random/c_distributions.pxd
+  h_a1ca0e9b4f9d10 1-120
+numpy/random/mtrand.pyi
+  h_a1ca0e9b4f9d10 1-681
+numpy/random/tests/data/mt19937-testset-1.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/data/mt19937-testset-2.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/data/pcg64-testset-1.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/data/pcg64-testset-2.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/data/pcg64dxsm-testset-1.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/data/pcg64dxsm-testset-2.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/data/philox-testset-1.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/data/philox-testset-2.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/data/sfc64-testset-1.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/data/sfc64-testset-2.csv
+  h_a1ca0e9b4f9d10 1-1001
+numpy/random/tests/test_direct.py
+  h_a1ca0e9b4f9d10 1-561
+numpy/random/tests/test_extending.py
+  h_a1ca0e9b4f9d10 1-115
+numpy/random/tests/test_generator_mt19937.py
+  h_a1ca0e9b4f9d10 1-2797
+numpy/random/tests/test_generator_mt19937_regressions.py
+  h_a1ca0e9b4f9d10 1-165
+numpy/random/tests/test_random.py
+  h_a1ca0e9b4f9d10 1-1751
+numpy/random/tests/test_randomstate.py
+  h_a1ca0e9b4f9d10 1-2124
+numpy/random/tests/test_randomstate_regression.py
+  h_a1ca0e9b4f9d10 1-216
+numpy/random/tests/test_regression.py
+  h_a1ca0e9b4f9d10 1-149
+numpy/random/tests/test_seed_sequence.py
+  h_a1ca0e9b4f9d10 1-80
+numpy/random/tests/test_smoke.py
+  h_a1ca0e9b4f9d10 1-818
+numpy/rec/__init__.py
+  h_a1ca0e9b4f9d10 1-2
+numpy/rec/__init__.pyi
+  h_a1ca0e9b4f9d10 1-13
+numpy/strings/__init__.py
+  h_a1ca0e9b4f9d10 1-2
+numpy/strings/__init__.pyi
+  h_a1ca0e9b4f9d10 1-53
+numpy/testing/__init__.py
+  h_a1ca0e9b4f9d10 1-22
+numpy/testing/__init__.pyi
+  h_a1ca0e9b4f9d10 1-49
+numpy/testing/_private/extbuild.py
+  h_a1ca0e9b4f9d10 1-248
+numpy/testing/_private/utils.py
+  h_a1ca0e9b4f9d10 1-2696
+numpy/testing/_private/utils.pyi
+  h_a1ca0e9b4f9d10 1-416
+numpy/testing/overrides.py
+  h_a1ca0e9b4f9d10 1-83
+numpy/testing/print_coercion_tables.py
+  h_a1ca0e9b4f9d10 1-201
+numpy/testing/tests/test_utils.py
+  h_a1ca0e9b4f9d10 1-1930
+numpy/tests/test__all__.py
+  h_a1ca0e9b4f9d10 1-9
+numpy/tests/test_configtool.py
+  h_a1ca0e9b4f9d10 1-43
+numpy/tests/test_ctypeslib.py
+  h_a1ca0e9b4f9d10 1-377
+numpy/tests/test_lazyloading.py
+  h_a1ca0e9b4f9d10 1-38
+numpy/tests/test_matlib.py
+  h_a1ca0e9b4f9d10 1-58
+numpy/tests/test_numpy_config.py
+  h_a1ca0e9b4f9d10 1-44
+numpy/tests/test_numpy_version.py
+  h_a1ca0e9b4f9d10 1-54
+numpy/tests/test_public_api.py
+  h_a1ca0e9b4f9d10 1-683
+numpy/tests/test_reloading.py
+  h_a1ca0e9b4f9d10 1-74
+numpy/tests/test_scripts.py
+  h_a1ca0e9b4f9d10 1-47
+numpy/tests/test_warnings.py
+  h_a1ca0e9b4f9d10 1-74
+numpy/typing/__init__.py
+  h_a1ca0e9b4f9d10 1-175
+numpy/typing/mypy_plugin.py
+  h_a1ca0e9b4f9d10 1-197
+numpy/typing/tests/data/fail/arithmetic.pyi
+  h_a1ca0e9b4f9d10 1-123
+numpy/typing/tests/data/fail/array_constructors.pyi
+  h_a1ca0e9b4f9d10 1-34
+numpy/typing/tests/data/fail/array_like.pyi
+  h_a1ca0e9b4f9d10 1-16
+numpy/typing/tests/data/fail/array_pad.pyi
+  h_a1ca0e9b4f9d10 1-6
+numpy/typing/tests/data/fail/arrayprint.pyi
+  h_a1ca0e9b4f9d10 1-16
+numpy/typing/tests/data/fail/arrayterator.pyi
+  h_a1ca0e9b4f9d10 1-14
+numpy/typing/tests/data/fail/bitwise_ops.pyi
+  h_a1ca0e9b4f9d10 1-21
+numpy/typing/tests/data/fail/char.pyi
+  h_a1ca0e9b4f9d10 1-69
+numpy/typing/tests/data/fail/chararray.pyi
+  h_a1ca0e9b4f9d10 1-62
+numpy/typing/tests/data/fail/comparisons.pyi
+  h_a1ca0e9b4f9d10 1-27
+numpy/typing/tests/data/fail/constants.pyi
+  h_a1ca0e9b4f9d10 1-3
+numpy/typing/tests/data/fail/datasource.pyi
+  h_a1ca0e9b4f9d10 1-15
+numpy/typing/tests/data/fail/dtype.pyi
+  h_a1ca0e9b4f9d10 1-20
+numpy/typing/tests/data/fail/einsumfunc.pyi
+  h_a1ca0e9b4f9d10 1-12
+numpy/typing/tests/data/fail/false_positives.pyi
+  h_a1ca0e9b4f9d10 1-11
+numpy/typing/tests/data/fail/flatiter.pyi
+  h_a1ca0e9b4f9d10 1-25
+numpy/typing/tests/data/fail/fromnumeric.pyi
+  h_a1ca0e9b4f9d10 1-161
+numpy/typing/tests/data/fail/histograms.pyi
+  h_a1ca0e9b4f9d10 1-12
+numpy/typing/tests/data/fail/index_tricks.pyi
+  h_a1ca0e9b4f9d10 1-14
+numpy/typing/tests/data/fail/lib_function_base.pyi
+  h_a1ca0e9b4f9d10 1-51
+numpy/typing/tests/data/fail/lib_polynomial.pyi
+  h_a1ca0e9b4f9d10 1-29
+numpy/typing/tests/data/fail/lib_utils.pyi
+  h_a1ca0e9b4f9d10 1-3
+numpy/typing/tests/data/fail/lib_version.pyi
+  h_a1ca0e9b4f9d10 1-6
+numpy/typing/tests/data/fail/linalg.pyi
+  h_a1ca0e9b4f9d10 1-48
+numpy/typing/tests/data/fail/memmap.pyi
+  h_a1ca0e9b4f9d10 1-5
+numpy/typing/tests/data/fail/modules.pyi
+  h_a1ca0e9b4f9d10 1-18
+numpy/typing/tests/data/fail/multiarray.pyi
+  h_a1ca0e9b4f9d10 1-53
+numpy/typing/tests/data/fail/ndarray.pyi
+  h_a1ca0e9b4f9d10 1-11
+numpy/typing/tests/data/fail/ndarray_misc.pyi
+  h_a1ca0e9b4f9d10 1-43
+numpy/typing/tests/data/fail/nditer.pyi
+  h_a1ca0e9b4f9d10 1-8
+numpy/typing/tests/data/fail/nested_sequence.pyi
+  h_a1ca0e9b4f9d10 1-17
+numpy/typing/tests/data/fail/npyio.pyi
+  h_a1ca0e9b4f9d10 1-23
+numpy/typing/tests/data/fail/numerictypes.pyi
+  h_a1ca0e9b4f9d10 1-5
+numpy/typing/tests/data/fail/random.pyi
+  h_a1ca0e9b4f9d10 1-62
+numpy/typing/tests/data/fail/rec.pyi
+  h_a1ca0e9b4f9d10 1-17
+numpy/typing/tests/data/fail/scalars.pyi
+  h_a1ca0e9b4f9d10 1-92
+numpy/typing/tests/data/fail/shape_base.pyi
+  h_a1ca0e9b4f9d10 1-8
+numpy/typing/tests/data/fail/stride_tricks.pyi
+  h_a1ca0e9b4f9d10 1-9
+numpy/typing/tests/data/fail/strings.pyi
+  h_a1ca0e9b4f9d10 1-69
+numpy/typing/tests/data/fail/testing.pyi
+  h_a1ca0e9b4f9d10 1-28
+numpy/typing/tests/data/fail/twodim_base.pyi
+  h_a1ca0e9b4f9d10 1-37
+numpy/typing/tests/data/fail/type_check.pyi
+  h_a1ca0e9b4f9d10 1-13
+numpy/typing/tests/data/fail/ufunc_config.pyi
+  h_a1ca0e9b4f9d10 1-21
+numpy/typing/tests/data/fail/ufunclike.pyi
+  h_a1ca0e9b4f9d10 1-21
+numpy/typing/tests/data/fail/ufuncs.pyi
+  h_a1ca0e9b4f9d10 1-41
+numpy/typing/tests/data/fail/warnings_and_errors.pyi
+  h_a1ca0e9b4f9d10 1-5
+numpy/typing/tests/data/misc/extended_precision.pyi
+  h_a1ca0e9b4f9d10 1-25
+numpy/typing/tests/data/mypy.ini
+  h_a1ca0e9b4f9d10 1-7
+numpy/typing/tests/data/pass/arithmetic.py
+  h_a1ca0e9b4f9d10 1-595
+numpy/typing/tests/data/pass/array_constructors.py
+  h_a1ca0e9b4f9d10 1-137
+numpy/typing/tests/data/pass/array_like.py
+  h_a1ca0e9b4f9d10 1-43
+numpy/typing/tests/data/pass/arrayprint.py
+  h_a1ca0e9b4f9d10 1-37
+numpy/typing/tests/data/pass/arrayterator.py
+  h_a1ca0e9b4f9d10 1-27
+numpy/typing/tests/data/pass/bitwise_ops.py
+  h_a1ca0e9b4f9d10 1-131
+numpy/typing/tests/data/pass/comparisons.py
+  h_a1ca0e9b4f9d10 1-301
+numpy/typing/tests/data/pass/dtype.py
+  h_a1ca0e9b4f9d10 1-57
+numpy/typing/tests/data/pass/einsumfunc.py
+  h_a1ca0e9b4f9d10 1-36
+numpy/typing/tests/data/pass/flatiter.py
+  h_a1ca0e9b4f9d10 1-16
+numpy/typing/tests/data/pass/fromnumeric.py
+  h_a1ca0e9b4f9d10 1-260
+numpy/typing/tests/data/pass/index_tricks.py
+  h_a1ca0e9b4f9d10 1-64
+numpy/typing/tests/data/pass/lib_utils.py
+  h_a1ca0e9b4f9d10 1-19
+numpy/typing/tests/data/pass/lib_version.py
+  h_a1ca0e9b4f9d10 1-18
+numpy/typing/tests/data/pass/literal.py
+  h_a1ca0e9b4f9d10 1-48
+numpy/typing/tests/data/pass/ma.py
+  h_a1ca0e9b4f9d10 1-8
+numpy/typing/tests/data/pass/mod.py
+  h_a1ca0e9b4f9d10 1-149
+numpy/typing/tests/data/pass/modules.py
+  h_a1ca0e9b4f9d10 1-45
+numpy/typing/tests/data/pass/multiarray.py
+  h_a1ca0e9b4f9d10 1-76
+numpy/typing/tests/data/pass/ndarray_conversion.py
+  h_a1ca0e9b4f9d10 1-87
+numpy/typing/tests/data/pass/ndarray_misc.py
+  h_a1ca0e9b4f9d10 1-176
+numpy/typing/tests/data/pass/ndarray_shape_manipulation.py
+  h_a1ca0e9b4f9d10 1-47
+numpy/typing/tests/data/pass/numeric.py
+  h_a1ca0e9b4f9d10 1-91
+numpy/typing/tests/data/pass/numerictypes.py
+  h_a1ca0e9b4f9d10 1-17
+numpy/typing/tests/data/pass/random.py
+  h_a1ca0e9b4f9d10 1-1497
+numpy/typing/tests/data/pass/scalars.py
+  h_a1ca0e9b4f9d10 1-240
+numpy/typing/tests/data/pass/simple.py
+  h_a1ca0e9b4f9d10 1-164
+numpy/typing/tests/data/pass/simple_py3.py
+  h_a1ca0e9b4f9d10 1-6
+numpy/typing/tests/data/pass/ufunc_config.py
+  h_a1ca0e9b4f9d10 1-64
+numpy/typing/tests/data/pass/ufunclike.py
+  h_a1ca0e9b4f9d10 1-47
+numpy/typing/tests/data/pass/ufuncs.py
+  h_a1ca0e9b4f9d10 1-16
+numpy/typing/tests/data/pass/warnings_and_errors.py
+  h_a1ca0e9b4f9d10 1-6
+numpy/typing/tests/data/reveal/arithmetic.pyi
+  h_a1ca0e9b4f9d10 1-516
+numpy/typing/tests/data/reveal/array_constructors.pyi
+  h_a1ca0e9b4f9d10 1-223
+numpy/typing/tests/data/reveal/arraypad.pyi
+  h_a1ca0e9b4f9d10 1-28
+numpy/typing/tests/data/reveal/arrayprint.pyi
+  h_a1ca0e9b4f9d10 1-31
+numpy/typing/tests/data/reveal/arraysetops.pyi
+  h_a1ca0e9b4f9d10 1-75
+numpy/typing/tests/data/reveal/arrayterator.pyi
+  h_a1ca0e9b4f9d10 1-33
+numpy/typing/tests/data/reveal/bitwise_ops.pyi
+  h_a1ca0e9b4f9d10 1-135
+numpy/typing/tests/data/reveal/char.pyi
+  h_a1ca0e9b4f9d10 1-152
+numpy/typing/tests/data/reveal/chararray.pyi
+  h_a1ca0e9b4f9d10 1-140
+numpy/typing/tests/data/reveal/comparisons.pyi
+  h_a1ca0e9b4f9d10 1-270
+numpy/typing/tests/data/reveal/constants.pyi
+  h_a1ca0e9b4f9d10 1-19
+numpy/typing/tests/data/reveal/ctypeslib.pyi
+  h_a1ca0e9b4f9d10 1-96
+numpy/typing/tests/data/reveal/datasource.pyi
+  h_a1ca0e9b4f9d10 1-29
+numpy/typing/tests/data/reveal/dtype.pyi
+  h_a1ca0e9b4f9d10 1-85
+numpy/typing/tests/data/reveal/einsumfunc.pyi
+  h_a1ca0e9b4f9d10 1-45
+numpy/typing/tests/data/reveal/emath.pyi
+  h_a1ca0e9b4f9d10 1-60
+numpy/typing/tests/data/reveal/false_positives.pyi
+  h_a1ca0e9b4f9d10 1-18
+numpy/typing/tests/data/reveal/fft.pyi
+  h_a1ca0e9b4f9d10 1-43
+numpy/typing/tests/data/reveal/flatiter.pyi
+  h_a1ca0e9b4f9d10 1-31
+numpy/typing/tests/data/reveal/fromnumeric.pyi
+  h_a1ca0e9b4f9d10 1-305
+numpy/typing/tests/data/reveal/getlimits.pyi
+  h_a1ca0e9b4f9d10 1-56
+numpy/typing/tests/data/reveal/histograms.pyi
+  h_a1ca0e9b4f9d10 1-31
+numpy/typing/tests/data/reveal/index_tricks.pyi
+  h_a1ca0e9b4f9d10 1-74
+numpy/typing/tests/data/reveal/lib_function_base.pyi
+  h_a1ca0e9b4f9d10 1-175
+numpy/typing/tests/data/reveal/lib_polynomial.pyi
+  h_a1ca0e9b4f9d10 1-150
+numpy/typing/tests/data/reveal/lib_utils.pyi
+  h_a1ca0e9b4f9d10 1-22
+numpy/typing/tests/data/reveal/lib_version.pyi
+  h_a1ca0e9b4f9d10 1-25
+numpy/typing/tests/data/reveal/linalg.pyi
+  h_a1ca0e9b4f9d10 1-134
+numpy/typing/tests/data/reveal/matrix.pyi
+  h_a1ca0e9b4f9d10 1-76
+numpy/typing/tests/data/reveal/memmap.pyi
+  h_a1ca0e9b4f9d10 1-25
+numpy/typing/tests/data/reveal/mod.pyi
+  h_a1ca0e9b4f9d10 1-148
+numpy/typing/tests/data/reveal/modules.pyi
+  h_a1ca0e9b4f9d10 1-56
+numpy/typing/tests/data/reveal/multiarray.pyi
+  h_a1ca0e9b4f9d10 1-143
+numpy/typing/tests/data/reveal/nbit_base_example.pyi
+  h_a1ca0e9b4f9d10 1-27
+numpy/typing/tests/data/reveal/ndarray_conversion.pyi
+  h_a1ca0e9b4f9d10 1-61
+numpy/typing/tests/data/reveal/ndarray_misc.pyi
+  h_a1ca0e9b4f9d10 1-215
+numpy/typing/tests/data/reveal/ndarray_shape_manipulation.pyi
+  h_a1ca0e9b4f9d10 1-44
+numpy/typing/tests/data/reveal/nditer.pyi
+  h_a1ca0e9b4f9d10 1-55
+numpy/typing/tests/data/reveal/nested_sequence.pyi
+  h_a1ca0e9b4f9d10 1-32
+numpy/typing/tests/data/reveal/npyio.pyi
+  h_a1ca0e9b4f9d10 1-89
+numpy/typing/tests/data/reveal/numeric.pyi
+  h_a1ca0e9b4f9d10 1-147
+numpy/typing/tests/data/reveal/numerictypes.pyi
+  h_a1ca0e9b4f9d10 1-55
+numpy/typing/tests/data/reveal/random.pyi
+  h_a1ca0e9b4f9d10 1-1555
+numpy/typing/tests/data/reveal/rec.pyi
+  h_a1ca0e9b4f9d10 1-172
+numpy/typing/tests/data/reveal/scalars.pyi
+  h_a1ca0e9b4f9d10 1-158
+numpy/typing/tests/data/reveal/shape_base.pyi
+  h_a1ca0e9b4f9d10 1-55
+numpy/typing/tests/data/reveal/stride_tricks.pyi
+  h_a1ca0e9b4f9d10 1-33
+numpy/typing/tests/data/reveal/strings.pyi
+  h_a1ca0e9b4f9d10 1-137
+numpy/typing/tests/data/reveal/testing.pyi
+  h_a1ca0e9b4f9d10 1-203
+numpy/typing/tests/data/reveal/twodim_base.pyi
+  h_a1ca0e9b4f9d10 1-99
+numpy/typing/tests/data/reveal/type_check.pyi
+  h_a1ca0e9b4f9d10 1-82
+numpy/typing/tests/data/reveal/ufunc_config.pyi
+  h_a1ca0e9b4f9d10 1-37
+numpy/typing/tests/data/reveal/ufunclike.pyi
+  h_a1ca0e9b4f9d10 1-37
+numpy/typing/tests/data/reveal/ufuncs.pyi
+  h_a1ca0e9b4f9d10 1-88
+numpy/typing/tests/data/reveal/warnings_and_errors.pyi
+  h_a1ca0e9b4f9d10 1-16
+numpy/typing/tests/test_isfile.py
+  h_a1ca0e9b4f9d10 1-32
+numpy/typing/tests/test_runtime.py
+  h_a1ca0e9b4f9d10 1-109
+numpy/typing/tests/test_typing.py
+  h_a1ca0e9b4f9d10 1-286
+numpy/version.py
+  h_a1ca0e9b4f9d10 1-11
+numpy/version.pyi
+  h_a1ca0e9b4f9d10 1-7
+pydantic-2.13.4.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+pydantic-2.13.4.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-1294
+pydantic-2.13.4.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-218
+pydantic-2.13.4.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+pydantic-2.13.4.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-21
+pydantic/__init__.py
+  h_a1ca0e9b4f9d10 1-456
+pydantic/_internal/_config.py
+  h_a1ca0e9b4f9d10 1-386
+pydantic/_internal/_core_metadata.py
+  h_a1ca0e9b4f9d10 1-97
+pydantic/_internal/_core_utils.py
+  h_a1ca0e9b4f9d10 1-174
+pydantic/_internal/_dataclasses.py
+  h_a1ca0e9b4f9d10 1-315
+pydantic/_internal/_decorators.py
+  h_a1ca0e9b4f9d10 1-873
+pydantic/_internal/_decorators_v1.py
+  h_a1ca0e9b4f9d10 1-174
+pydantic/_internal/_discriminated_union.py
+  h_a1ca0e9b4f9d10 1-494
+pydantic/_internal/_docs_extraction.py
+  h_a1ca0e9b4f9d10 1-113
+pydantic/_internal/_fields.py
+  h_a1ca0e9b4f9d10 1-729
+pydantic/_internal/_forward_ref.py
+  h_a1ca0e9b4f9d10 1-23
+pydantic/_internal/_generate_schema.py
+  h_a1ca0e9b4f9d10 1-2934
+pydantic/_internal/_generics.py
+  h_a1ca0e9b4f9d10 1-530
+pydantic/_internal/_git.py
+  h_a1ca0e9b4f9d10 1-27
+pydantic/_internal/_import_utils.py
+  h_a1ca0e9b4f9d10 1-20
+pydantic/_internal/_internal_dataclass.py
+  h_a1ca0e9b4f9d10 1-7
+pydantic/_internal/_known_annotated_metadata.py
+  h_a1ca0e9b4f9d10 1-403
+pydantic/_internal/_mock_val_ser.py
+  h_a1ca0e9b4f9d10 1-228
+pydantic/_internal/_model_construction.py
+  h_a1ca0e9b4f9d10 1-868
+pydantic/_internal/_namespace_utils.py
+  h_a1ca0e9b4f9d10 1-293
+pydantic/_internal/_repr.py
+  h_a1ca0e9b4f9d10 1-124
+pydantic/_internal/_schema_gather.py
+  h_a1ca0e9b4f9d10 1-212
+pydantic/_internal/_schema_generation_shared.py
+  h_a1ca0e9b4f9d10 1-125
+pydantic/_internal/_serializers.py
+  h_a1ca0e9b4f9d10 1-53
+pydantic/_internal/_signature.py
+  h_a1ca0e9b4f9d10 1-189
+pydantic/_internal/_typing_extra.py
+  h_a1ca0e9b4f9d10 1-785
+pydantic/_internal/_utils.py
+  h_a1ca0e9b4f9d10 1-446
+pydantic/_internal/_validate_call.py
+  h_a1ca0e9b4f9d10 1-141
+pydantic/_internal/_validators.py
+  h_a1ca0e9b4f9d10 1-534
+pydantic/_migration.py
+  h_a1ca0e9b4f9d10 1-316
+pydantic/alias_generators.py
+  h_a1ca0e9b4f9d10 1-62
+pydantic/aliases.py
+  h_a1ca0e9b4f9d10 1-135
+pydantic/annotated_handlers.py
+  h_a1ca0e9b4f9d10 1-122
+pydantic/class_validators.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/color.py
+  h_a1ca0e9b4f9d10 1-604
+pydantic/config.py
+  h_a1ca0e9b4f9d10 1-1296
+pydantic/dataclasses.py
+  h_a1ca0e9b4f9d10 1-413
+pydantic/datetime_parse.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/decorator.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/deprecated/class_validators.py
+  h_a1ca0e9b4f9d10 1-256
+pydantic/deprecated/config.py
+  h_a1ca0e9b4f9d10 1-72
+pydantic/deprecated/copy_internals.py
+  h_a1ca0e9b4f9d10 1-224
+pydantic/deprecated/decorator.py
+  h_a1ca0e9b4f9d10 1-284
+pydantic/deprecated/json.py
+  h_a1ca0e9b4f9d10 1-141
+pydantic/deprecated/parse.py
+  h_a1ca0e9b4f9d10 1-80
+pydantic/deprecated/tools.py
+  h_a1ca0e9b4f9d10 1-103
+pydantic/env_settings.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/error_wrappers.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/errors.py
+  h_a1ca0e9b4f9d10 1-189
+pydantic/experimental/__init__.py
+  h_a1ca0e9b4f9d10 1
+pydantic/experimental/arguments_schema.py
+  h_a1ca0e9b4f9d10 1-44
+pydantic/experimental/missing_sentinel.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/experimental/pipeline.py
+  h_a1ca0e9b4f9d10 1-663
+pydantic/fields.py
+  h_a1ca0e9b4f9d10 1-1892
+pydantic/functional_serializers.py
+  h_a1ca0e9b4f9d10 1-470
+pydantic/functional_validators.py
+  h_a1ca0e9b4f9d10 1-889
+pydantic/generics.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/json.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/json_schema.py
+  h_a1ca0e9b4f9d10 1-2911
+pydantic/main.py
+  h_a1ca0e9b4f9d10 1-1838
+pydantic/mypy.py
+  h_a1ca0e9b4f9d10 1-1412
+pydantic/networks.py
+  h_a1ca0e9b4f9d10 1-1332
+pydantic/parse.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/plugin/__init__.py
+  h_a1ca0e9b4f9d10 1-193
+pydantic/plugin/_loader.py
+  h_a1ca0e9b4f9d10 1-58
+pydantic/plugin/_schema_validator.py
+  h_a1ca0e9b4f9d10 1-143
+pydantic/root_model.py
+  h_a1ca0e9b4f9d10 1-157
+pydantic/schema.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/tools.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/type_adapter.py
+  h_a1ca0e9b4f9d10 1-801
+pydantic/types.py
+  h_a1ca0e9b4f9d10 1-3310
+pydantic/typing.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/utils.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/v1/__init__.py
+  h_a1ca0e9b4f9d10 1-131
+pydantic/v1/_hypothesis_plugin.py
+  h_a1ca0e9b4f9d10 1-391
+pydantic/v1/annotated_types.py
+  h_a1ca0e9b4f9d10 1-72
+pydantic/v1/class_validators.py
+  h_a1ca0e9b4f9d10 1-361
+pydantic/v1/color.py
+  h_a1ca0e9b4f9d10 1-494
+pydantic/v1/config.py
+  h_a1ca0e9b4f9d10 1-191
+pydantic/v1/dataclasses.py
+  h_a1ca0e9b4f9d10 1-500
+pydantic/v1/datetime_parse.py
+  h_a1ca0e9b4f9d10 1-248
+pydantic/v1/decorator.py
+  h_a1ca0e9b4f9d10 1-264
+pydantic/v1/env_settings.py
+  h_a1ca0e9b4f9d10 1-350
+pydantic/v1/error_wrappers.py
+  h_a1ca0e9b4f9d10 1-161
+pydantic/v1/errors.py
+  h_a1ca0e9b4f9d10 1-646
+pydantic/v1/fields.py
+  h_a1ca0e9b4f9d10 1-1253
+pydantic/v1/generics.py
+  h_a1ca0e9b4f9d10 1-400
+pydantic/v1/json.py
+  h_a1ca0e9b4f9d10 1-112
+pydantic/v1/main.py
+  h_a1ca0e9b4f9d10 1-1130
+pydantic/v1/mypy.py
+  h_a1ca0e9b4f9d10 1-949
+pydantic/v1/networks.py
+  h_a1ca0e9b4f9d10 1-747
+pydantic/v1/parse.py
+  h_a1ca0e9b4f9d10 1-66
+pydantic/v1/schema.py
+  h_a1ca0e9b4f9d10 1-1163
+pydantic/v1/tools.py
+  h_a1ca0e9b4f9d10 1-92
+pydantic/v1/types.py
+  h_a1ca0e9b4f9d10 1-1205
+pydantic/v1/typing.py
+  h_a1ca0e9b4f9d10 1-627
+pydantic/v1/utils.py
+  h_a1ca0e9b4f9d10 1-807
+pydantic/v1/validators.py
+  h_a1ca0e9b4f9d10 1-768
+pydantic/v1/version.py
+  h_a1ca0e9b4f9d10 1-38
+pydantic/validate_call_decorator.py
+  h_a1ca0e9b4f9d10 1-116
+pydantic/validators.py
+  h_a1ca0e9b4f9d10 1-5
+pydantic/version.py
+  h_a1ca0e9b4f9d10 1-113
+pydantic/warnings.py
+  h_a1ca0e9b4f9d10 1-122
+pydantic_core-2.46.4.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+pydantic_core-2.46.4.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-173
+pydantic_core-2.46.4.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-13
+pydantic_core-2.46.4.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+pydantic_core-2.46.4.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-21
+pydantic_core-2.46.4.dist-info/sboms/pydantic-core.cyclonedx.json
+  h_a1ca0e9b4f9d10 1-3332
+pydantic_core/__init__.py
+  h_a1ca0e9b4f9d10 1-171
+pydantic_core/_pydantic_core.pyi
+  h_a1ca0e9b4f9d10 1-1056
+pydantic_core/core_schema.py
+  h_a1ca0e9b4f9d10 1-4461
+pypdf-6.14.2.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+pypdf-6.14.2.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-172
+pypdf-6.14.2.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-117
+pypdf-6.14.2.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+pypdf-6.14.2.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-29
+pypdf/__init__.py
+  h_a1ca0e9b4f9d10 1-48
+pypdf/_cmap.py
+  h_a1ca0e9b4f9d10 1-375
+pypdf/_codecs/__init__.py
+  h_a1ca0e9b4f9d10 1-55
+pypdf/_codecs/_codecs.py
+  h_a1ca0e9b4f9d10 1-284
+pypdf/_codecs/adobe_glyphs.py
+  h_a1ca0e9b4f9d10 1-13969
+pypdf/_codecs/core_font_metrics.py
+  h_a1ca0e9b4f9d10 1-4483
+pypdf/_codecs/pdfdoc.py
+  h_a1ca0e9b4f9d10 1-264
+pypdf/_codecs/std.py
+  h_a1ca0e9b4f9d10 1-258
+pypdf/_codecs/symbol.py
+  h_a1ca0e9b4f9d10 1-260
+pypdf/_codecs/zapfding.py
+  h_a1ca0e9b4f9d10 1-261
+pypdf/_crypt_providers/__init__.py
+  h_a1ca0e9b4f9d10 1-80
+pypdf/_crypt_providers/_base.py
+  h_a1ca0e9b4f9d10 1-38
+pypdf/_crypt_providers/_cryptography.py
+  h_a1ca0e9b4f9d10 1-132
+pypdf/_crypt_providers/_fallback.py
+  h_a1ca0e9b4f9d10 1-93
+pypdf/_crypt_providers/_pycryptodome.py
+  h_a1ca0e9b4f9d10 1-110
+pypdf/_doc_common.py
+  h_a1ca0e9b4f9d10 1-1505
+pypdf/_encryption.py
+  h_a1ca0e9b4f9d10 1-1305
+pypdf/_font.py
+  h_a1ca0e9b4f9d10 1-722
+pypdf/_page.py
+  h_a1ca0e9b4f9d10 1-2492
+pypdf/_page_labels.py
+  h_a1ca0e9b4f9d10 1-321
+pypdf/_protocols.py
+  h_a1ca0e9b4f9d10 1-86
+pypdf/_reader.py
+  h_a1ca0e9b4f9d10 1-1604
+pypdf/_text_extraction/__init__.py
+  h_a1ca0e9b4f9d10 1-246
+pypdf/_text_extraction/_layout_mode/__init__.py
+  h_a1ca0e9b4f9d10 1-16
+pypdf/_text_extraction/_layout_mode/_fixed_width_page.py
+  h_a1ca0e9b4f9d10 1-447
+pypdf/_text_extraction/_layout_mode/_text_state_manager.py
+  h_a1ca0e9b4f9d10 1-203
+pypdf/_text_extraction/_layout_mode/_text_state_params.py
+  h_a1ca0e9b4f9d10 1-161
+pypdf/_text_extraction/_text_extractor.py
+  h_a1ca0e9b4f9d10 1-358
+pypdf/_utils.py
+  h_a1ca0e9b4f9d10 1-642
+pypdf/_version.py
+  h_a1ca0e9b4f9d10 1
+pypdf/_writer.py
+  h_a1ca0e9b4f9d10 1-3424
+pypdf/annotations/__init__.py
+  h_a1ca0e9b4f9d10 1-42
+pypdf/annotations/_base.py
+  h_a1ca0e9b4f9d10 1-29
+pypdf/annotations/_markup_annotations.py
+  h_a1ca0e9b4f9d10 1-351
+pypdf/annotations/_non_markup_annotations.py
+  h_a1ca0e9b4f9d10 1-106
+pypdf/constants.py
+  h_a1ca0e9b4f9d10 1-814
+pypdf/errors.py
+  h_a1ca0e9b4f9d10 1-74
+pypdf/filters.py
+  h_a1ca0e9b4f9d10 1-869
+pypdf/generic/__init__.py
+  h_a1ca0e9b4f9d10 1-115
+pypdf/generic/_appearance_stream.py
+  h_a1ca0e9b4f9d10 1-668
+pypdf/generic/_base.py
+  h_a1ca0e9b4f9d10 1-960
+pypdf/generic/_data_structures.py
+  h_a1ca0e9b4f9d10 1-1874
+pypdf/generic/_files.py
+  h_a1ca0e9b4f9d10 1-404
+pypdf/generic/_fit.py
+  h_a1ca0e9b4f9d10 1-174
+pypdf/generic/_image_inline.py
+  h_a1ca0e9b4f9d10 1-322
+pypdf/generic/_image_xobject.py
+  h_a1ca0e9b4f9d10 1-623
+pypdf/generic/_link.py
+  h_a1ca0e9b4f9d10 1-148
+pypdf/generic/_outline.py
+  h_a1ca0e9b4f9d10 1-33
+pypdf/generic/_rectangle.py
+  h_a1ca0e9b4f9d10 1-136
+pypdf/generic/_utils.py
+  h_a1ca0e9b4f9d10 1-215
+pypdf/generic/_viewerpref.py
+  h_a1ca0e9b4f9d10 1-164
+pypdf/pagerange.py
+  h_a1ca0e9b4f9d10 1-200
+pypdf/papersizes.py
+  h_a1ca0e9b4f9d10 1-52
+pypdf/types.py
+  h_a1ca0e9b4f9d10 1-80
+pypdf/xmp.py
+  h_a1ca0e9b4f9d10 1-803
+python_dotenv-1.2.1.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+python_dotenv-1.2.1.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-749
+python_dotenv-1.2.1.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-25
+python_dotenv-1.2.1.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-5
+python_dotenv-1.2.1.dist-info/entry_points.txt
+  h_a1ca0e9b4f9d10 1-2
+python_dotenv-1.2.1.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-27
+python_dotenv-1.2.1.dist-info/top_level.txt
+  h_a1ca0e9b4f9d10 1
+pyyaml-6.0.3.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+pyyaml-6.0.3.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-59
+pyyaml-6.0.3.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-43
+pyyaml-6.0.3.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-6
+pyyaml-6.0.3.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-20
+pyyaml-6.0.3.dist-info/top_level.txt
+  h_a1ca0e9b4f9d10 1-2
+starlette-0.49.3.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+starlette-0.49.3.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-178
+starlette-0.49.3.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-74
+starlette-0.49.3.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+starlette-0.49.3.dist-info/licenses/LICENSE.md
+  h_a1ca0e9b4f9d10 1-27
+starlette/__init__.py
+  h_a1ca0e9b4f9d10 1
+starlette/_exception_handler.py
+  h_a1ca0e9b4f9d10 1-65
+starlette/_utils.py
+  h_a1ca0e9b4f9d10 1-103
+starlette/applications.py
+  h_a1ca0e9b4f9d10 1-250
+starlette/authentication.py
+  h_a1ca0e9b4f9d10 1-148
+starlette/background.py
+  h_a1ca0e9b4f9d10 1-42
+starlette/concurrency.py
+  h_a1ca0e9b4f9d10 1-63
+starlette/config.py
+  h_a1ca0e9b4f9d10 1-140
+starlette/convertors.py
+  h_a1ca0e9b4f9d10 1-89
+starlette/datastructures.py
+  h_a1ca0e9b4f9d10 1-692
+starlette/endpoints.py
+  h_a1ca0e9b4f9d10 1-123
+starlette/exceptions.py
+  h_a1ca0e9b4f9d10 1-33
+starlette/formparsers.py
+  h_a1ca0e9b4f9d10 1-276
+starlette/middleware/__init__.py
+  h_a1ca0e9b4f9d10 1-44
+starlette/middleware/authentication.py
+  h_a1ca0e9b4f9d10 1-52
+starlette/middleware/base.py
+  h_a1ca0e9b4f9d10 1-244
+starlette/middleware/cors.py
+  h_a1ca0e9b4f9d10 1-172
+starlette/middleware/errors.py
+  h_a1ca0e9b4f9d10 1-259
+starlette/middleware/exceptions.py
+  h_a1ca0e9b4f9d10 1-73
+starlette/middleware/gzip.py
+  h_a1ca0e9b4f9d10 1-145
+starlette/middleware/httpsredirect.py
+  h_a1ca0e9b4f9d10 1-19
+starlette/middleware/sessions.py
+  h_a1ca0e9b4f9d10 1-85
+starlette/middleware/trustedhost.py
+  h_a1ca0e9b4f9d10 1-60
+starlette/middleware/wsgi.py
+  h_a1ca0e9b4f9d10 1-153
+starlette/requests.py
+  h_a1ca0e9b4f9d10 1-324
+starlette/responses.py
+  h_a1ca0e9b4f9d10 1-566
+starlette/routing.py
+  h_a1ca0e9b4f9d10 1-876
+starlette/schemas.py
+  h_a1ca0e9b4f9d10 1-147
+starlette/staticfiles.py
+  h_a1ca0e9b4f9d10 1-217
+starlette/status.py
+  h_a1ca0e9b4f9d10 1-209
+starlette/templating.py
+  h_a1ca0e9b4f9d10 1-217
+starlette/testclient.py
+  h_a1ca0e9b4f9d10 1-745
+starlette/types.py
+  h_a1ca0e9b4f9d10 1-26
+starlette/websockets.py
+  h_a1ca0e9b4f9d10 1-196
+typing_extensions-4.16.0.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+typing_extensions-4.16.0.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-73
+typing_extensions-4.16.0.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-7
+typing_extensions-4.16.0.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+typing_extensions-4.16.0.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-279
+typing_extensions.py
+  h_a1ca0e9b4f9d10 1-4422
+typing_inspection-0.4.2.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+typing_inspection-0.4.2.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-49
+typing_inspection-0.4.2.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-13
+typing_inspection-0.4.2.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+typing_inspection-0.4.2.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-21
+typing_inspection/introspection.py
+  h_a1ca0e9b4f9d10 1-587
+typing_inspection/typing_objects.py
+  h_a1ca0e9b4f9d10 1-607
+typing_inspection/typing_objects.pyi
+  h_a1ca0e9b4f9d10 1-417
+uvicorn-0.39.0.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+uvicorn-0.39.0.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-192
+uvicorn-0.39.0.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-89
+uvicorn-0.39.0.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+uvicorn-0.39.0.dist-info/entry_points.txt
+  h_a1ca0e9b4f9d10 1-2
+uvicorn-0.39.0.dist-info/licenses/LICENSE.md
+  h_a1ca0e9b4f9d10 1-27
+uvicorn/__init__.py
+  h_a1ca0e9b4f9d10 1-5
+uvicorn/__main__.py
+  h_a1ca0e9b4f9d10 1-4
+uvicorn/_compat.py
+  h_a1ca0e9b4f9d10 1-91
+uvicorn/_subprocess.py
+  h_a1ca0e9b4f9d10 1-84
+uvicorn/_types.py
+  h_a1ca0e9b4f9d10 1-281
+uvicorn/config.py
+  h_a1ca0e9b4f9d10 1-549
+uvicorn/importer.py
+  h_a1ca0e9b4f9d10 1-34
+uvicorn/lifespan/off.py
+  h_a1ca0e9b4f9d10 1-17
+uvicorn/lifespan/on.py
+  h_a1ca0e9b4f9d10 1-137
+uvicorn/logging.py
+  h_a1ca0e9b4f9d10 1-117
+uvicorn/loops/asyncio.py
+  h_a1ca0e9b4f9d10 1-11
+uvicorn/loops/auto.py
+  h_a1ca0e9b4f9d10 1-17
+uvicorn/loops/uvloop.py
+  h_a1ca0e9b4f9d10 1-10
+uvicorn/main.py
+  h_a1ca0e9b4f9d10 1-617
+uvicorn/middleware/asgi2.py
+  h_a1ca0e9b4f9d10 1-15
+uvicorn/middleware/message_logger.py
+  h_a1ca0e9b4f9d10 1-87
+uvicorn/middleware/proxy_headers.py
+  h_a1ca0e9b4f9d10 1-142
+uvicorn/middleware/wsgi.py
+  h_a1ca0e9b4f9d10 1-199
+uvicorn/protocols/http/auto.py
+  h_a1ca0e9b4f9d10 1-15
+uvicorn/protocols/http/flow_control.py
+  h_a1ca0e9b4f9d10 1-54
+uvicorn/protocols/http/h11_impl.py
+  h_a1ca0e9b4f9d10 1-549
+uvicorn/protocols/http/httptools_impl.py
+  h_a1ca0e9b4f9d10 1-576
+uvicorn/protocols/utils.py
+  h_a1ca0e9b4f9d10 1-56
+uvicorn/protocols/websockets/auto.py
+  h_a1ca0e9b4f9d10 1-21
+uvicorn/protocols/websockets/websockets_impl.py
+  h_a1ca0e9b4f9d10 1-384
+uvicorn/protocols/websockets/websockets_sansio_impl.py
+  h_a1ca0e9b4f9d10 1-415
+uvicorn/protocols/websockets/wsproto_impl.py
+  h_a1ca0e9b4f9d10 1-375
+uvicorn/py.typed
+  h_a1ca0e9b4f9d10 1
+uvicorn/server.py
+  h_a1ca0e9b4f9d10 1-338
+uvicorn/supervisors/__init__.py
+  h_a1ca0e9b4f9d10 1-16
+uvicorn/supervisors/basereload.py
+  h_a1ca0e9b4f9d10 1-126
+uvicorn/supervisors/multiprocess.py
+  h_a1ca0e9b4f9d10 1-222
+uvicorn/supervisors/statreload.py
+  h_a1ca0e9b4f9d10 1-53
+uvicorn/supervisors/watchfilesreload.py
+  h_a1ca0e9b4f9d10 1-85
+uvicorn/workers.py
+  h_a1ca0e9b4f9d10 1-111
+uvloop-0.22.1.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+uvloop-0.22.1.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-176
+uvloop-0.22.1.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-69
+uvloop-0.22.1.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-6
+uvloop-0.22.1.dist-info/licenses/LICENSE-APACHE
+  h_a1ca0e9b4f9d10 1-203
+uvloop-0.22.1.dist-info/licenses/LICENSE-MIT
+  h_a1ca0e9b4f9d10 1-21
+uvloop-0.22.1.dist-info/top_level.txt
+  h_a1ca0e9b4f9d10 1
+uvloop/__init__.py
+  h_a1ca0e9b4f9d10 1-233
+uvloop/_noop.py
+  h_a1ca0e9b4f9d10 1-3
+uvloop/_testbase.py
+  h_a1ca0e9b4f9d10 1-552
+uvloop/_version.py
+  h_a1ca0e9b4f9d10 1-13
+uvloop/cbhandles.pxd
+  h_a1ca0e9b4f9d10 1-39
+uvloop/cbhandles.pyx
+  h_a1ca0e9b4f9d10 1-434
+uvloop/dns.pyx
+  h_a1ca0e9b4f9d10 1-479
+uvloop/errors.pyx
+  h_a1ca0e9b4f9d10 1-113
+uvloop/handles/async_.pxd
+  h_a1ca0e9b4f9d10 1-11
+uvloop/handles/async_.pyx
+  h_a1ca0e9b4f9d10 1-56
+uvloop/handles/basetransport.pxd
+  h_a1ca0e9b4f9d10 1-54
+uvloop/handles/basetransport.pyx
+  h_a1ca0e9b4f9d10 1-293
+uvloop/handles/check.pxd
+  h_a1ca0e9b4f9d10 1-14
+uvloop/handles/check.pyx
+  h_a1ca0e9b4f9d10 1-72
+uvloop/handles/fsevent.pxd
+  h_a1ca0e9b4f9d10 1-12
+uvloop/handles/fsevent.pyx
+  h_a1ca0e9b4f9d10 1-116
+uvloop/handles/handle.pxd
+  h_a1ca0e9b4f9d10 1-48
+uvloop/handles/handle.pyx
+  h_a1ca0e9b4f9d10 1-395
+uvloop/handles/idle.pxd
+  h_a1ca0e9b4f9d10 1-14
+uvloop/handles/idle.pyx
+  h_a1ca0e9b4f9d10 1-72
+uvloop/handles/pipe.pxd
+  h_a1ca0e9b4f9d10 1-33
+uvloop/handles/pipe.pyx
+  h_a1ca0e9b4f9d10 1-247
+uvloop/handles/poll.pxd
+  h_a1ca0e9b4f9d10 1-25
+uvloop/handles/poll.pyx
+  h_a1ca0e9b4f9d10 1-233
+uvloop/handles/process.pxd
+  h_a1ca0e9b4f9d10 1-80
+uvloop/handles/process.pyx
+  h_a1ca0e9b4f9d10 1-792
+uvloop/handles/stream.pxd
+  h_a1ca0e9b4f9d10 1-50
+uvloop/handles/stream.pyx
+  h_a1ca0e9b4f9d10 1-1016
+uvloop/handles/streamserver.pxd
+  h_a1ca0e9b4f9d10 1-26
+uvloop/handles/streamserver.pyx
+  h_a1ca0e9b4f9d10 1-150
+uvloop/handles/tcp.pxd
+  h_a1ca0e9b4f9d10 1-26
+uvloop/handles/tcp.pyx
+  h_a1ca0e9b4f9d10 1-228
+uvloop/handles/timer.pxd
+  h_a1ca0e9b4f9d10 1-18
+uvloop/handles/timer.pyx
+  h_a1ca0e9b4f9d10 1-89
+uvloop/handles/udp.pxd
+  h_a1ca0e9b4f9d10 1-22
+uvloop/handles/udp.pyx
+  h_a1ca0e9b4f9d10 1-408
+uvloop/includes/__init__.py
+  h_a1ca0e9b4f9d10 1-23
+uvloop/includes/consts.pxi
+  h_a1ca0e9b4f9d10 1-33
+uvloop/includes/debug.pxd
+  h_a1ca0e9b4f9d10 1-3
+uvloop/includes/flowcontrol.pxd
+  h_a1ca0e9b4f9d10 1-23
+uvloop/includes/python.pxd
+  h_a1ca0e9b4f9d10 1-31
+uvloop/includes/stdlib.pxi
+  h_a1ca0e9b4f9d10 1-176
+uvloop/includes/system.pxd
+  h_a1ca0e9b4f9d10 1-96
+uvloop/includes/uv.pxd
+  h_a1ca0e9b4f9d10 1-506
+uvloop/loop.pxd
+  h_a1ca0e9b4f9d10 1-230
+uvloop/loop.pyi
+  h_a1ca0e9b4f9d10 1-297
+uvloop/loop.pyx
+  h_a1ca0e9b4f9d10 1-3424
+uvloop/lru.pyx
+  h_a1ca0e9b4f9d10 1-79
+uvloop/pseudosock.pyx
+  h_a1ca0e9b4f9d10 1-209
+uvloop/request.pxd
+  h_a1ca0e9b4f9d10 1-8
+uvloop/request.pyx
+  h_a1ca0e9b4f9d10 1-65
+uvloop/server.pxd
+  h_a1ca0e9b4f9d10 1-19
+uvloop/server.pyx
+  h_a1ca0e9b4f9d10 1-136
+uvloop/sslproto.pxd
+  h_a1ca0e9b4f9d10 1-138
+uvloop/sslproto.pyx
+  h_a1ca0e9b4f9d10 1-950
+watchfiles-1.1.1.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+watchfiles-1.1.1.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-148
+watchfiles-1.1.1.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-24
+watchfiles-1.1.1.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-4
+watchfiles-1.1.1.dist-info/entry_points.txt
+  h_a1ca0e9b4f9d10 1-2
+watchfiles-1.1.1.dist-info/licenses/LICENSE
+  h_a1ca0e9b4f9d10 1-21
+watchfiles/__init__.py
+  h_a1ca0e9b4f9d10 1-17
+watchfiles/__main__.py
+  h_a1ca0e9b4f9d10 1-4
+watchfiles/_rust_notify.pyi
+  h_a1ca0e9b4f9d10 1-111
+watchfiles/cli.py
+  h_a1ca0e9b4f9d10 1-224
+watchfiles/filters.py
+  h_a1ca0e9b4f9d10 1-149
+watchfiles/main.py
+  h_a1ca0e9b4f9d10 1-373
+watchfiles/py.typed
+  h_a1ca0e9b4f9d10 1
+watchfiles/run.py
+  h_a1ca0e9b4f9d10 1-438
+watchfiles/version.py
+  h_a1ca0e9b4f9d10 1-5
+websockets-15.0.1.dist-info/INSTALLER
+  h_a1ca0e9b4f9d10 1
+websockets-15.0.1.dist-info/LICENSE
+  h_a1ca0e9b4f9d10 1-24
+websockets-15.0.1.dist-info/METADATA
+  h_a1ca0e9b4f9d10 1-179
+websockets-15.0.1.dist-info/RECORD
+  h_a1ca0e9b4f9d10 1-107
+websockets-15.0.1.dist-info/WHEEL
+  h_a1ca0e9b4f9d10 1-5
+websockets-15.0.1.dist-info/entry_points.txt
+  h_a1ca0e9b4f9d10 1-2
+websockets-15.0.1.dist-info/top_level.txt
+  h_a1ca0e9b4f9d10 1
+websockets/__init__.py
+  h_a1ca0e9b4f9d10 1-236
+websockets/__main__.py
+  h_a1ca0e9b4f9d10 1-5
+websockets/asyncio/async_timeout.py
+  h_a1ca0e9b4f9d10 1-282
+websockets/asyncio/client.py
+  h_a1ca0e9b4f9d10 1-820
+websockets/asyncio/compatibility.py
+  h_a1ca0e9b4f9d10 1-30
+websockets/asyncio/connection.py
+  h_a1ca0e9b4f9d10 1-1237
+websockets/asyncio/messages.py
+  h_a1ca0e9b4f9d10 1-314
+websockets/asyncio/router.py
+  h_a1ca0e9b4f9d10 1-198
+websockets/asyncio/server.py
+  h_a1ca0e9b4f9d10 1-981
+websockets/auth.py
+  h_a1ca0e9b4f9d10 1-18
+websockets/cli.py
+  h_a1ca0e9b4f9d10 1-178
+websockets/client.py
+  h_a1ca0e9b4f9d10 1-389
+websockets/connection.py
+  h_a1ca0e9b4f9d10 1-12
+websockets/datastructures.py
+  h_a1ca0e9b4f9d10 1-187
+websockets/exceptions.py
+  h_a1ca0e9b4f9d10 1-473
+websockets/extensions/__init__.py
+  h_a1ca0e9b4f9d10 1-4
+websockets/extensions/base.py
+  h_a1ca0e9b4f9d10 1-123
+websockets/extensions/permessage_deflate.py
+  h_a1ca0e9b4f9d10 1-697
+websockets/frames.py
+  h_a1ca0e9b4f9d10 1-430
+websockets/headers.py
+  h_a1ca0e9b4f9d10 1-586
+websockets/http.py
+  h_a1ca0e9b4f9d10 1-20
+websockets/http11.py
+  h_a1ca0e9b4f9d10 1-427
+websockets/imports.py
+  h_a1ca0e9b4f9d10 1-100
+websockets/legacy/__init__.py
+  h_a1ca0e9b4f9d10 1-11
+websockets/legacy/auth.py
+  h_a1ca0e9b4f9d10 1-190
+websockets/legacy/client.py
+  h_a1ca0e9b4f9d10 1-705
+websockets/legacy/exceptions.py
+  h_a1ca0e9b4f9d10 1-71
+websockets/legacy/framing.py
+  h_a1ca0e9b4f9d10 1-225
+websockets/legacy/handshake.py
+  h_a1ca0e9b4f9d10 1-158
+websockets/legacy/http.py
+  h_a1ca0e9b4f9d10 1-201
+websockets/legacy/protocol.py
+  h_a1ca0e9b4f9d10 1-1641
+websockets/legacy/server.py
+  h_a1ca0e9b4f9d10 1-1191
+websockets/protocol.py
+  h_a1ca0e9b4f9d10 1-758
+websockets/server.py
+  h_a1ca0e9b4f9d10 1-587
+websockets/speedups.c
+  h_a1ca0e9b4f9d10 1-222
+websockets/speedups.pyi
+  h_a1ca0e9b4f9d10 1
+websockets/streams.py
+  h_a1ca0e9b4f9d10 1-151
+websockets/sync/client.py
+  h_a1ca0e9b4f9d10 1-648
+websockets/sync/connection.py
+  h_a1ca0e9b4f9d10 1-1072
+websockets/sync/messages.py
+  h_a1ca0e9b4f9d10 1-345
+websockets/sync/router.py
+  h_a1ca0e9b4f9d10 1-192
+websockets/sync/server.py
+  h_a1ca0e9b4f9d10 1-763
+websockets/sync/utils.py
+  h_a1ca0e9b4f9d10 1-45
+websockets/typing.py
+  h_a1ca0e9b4f9d10 1-74
+websockets/uri.py
+  h_a1ca0e9b4f9d10 1-225
+websockets/utils.py
+  h_a1ca0e9b4f9d10 1-51
+websockets/version.py
+  h_a1ca0e9b4f9d10 1-92
+yaml/__init__.py
+  h_a1ca0e9b4f9d10 1-390
+yaml/composer.py
+  h_a1ca0e9b4f9d10 1-139
+yaml/constructor.py
+  h_a1ca0e9b4f9d10 1-748
+yaml/cyaml.py
+  h_a1ca0e9b4f9d10 1-101
+yaml/dumper.py
+  h_a1ca0e9b4f9d10 1-62
+yaml/emitter.py
+  h_a1ca0e9b4f9d10 1-1137
+yaml/error.py
+  h_a1ca0e9b4f9d10 1-75
+yaml/events.py
+  h_a1ca0e9b4f9d10 1-86
+yaml/loader.py
+  h_a1ca0e9b4f9d10 1-63
+yaml/nodes.py
+  h_a1ca0e9b4f9d10 1-49
+yaml/parser.py
+  h_a1ca0e9b4f9d10 1-589
+yaml/reader.py
+  h_a1ca0e9b4f9d10 1-185
+yaml/representer.py
+  h_a1ca0e9b4f9d10 1-389
+yaml/resolver.py
+  h_a1ca0e9b4f9d10 1-227
+yaml/scanner.py
+  h_a1ca0e9b4f9d10 1-1435
+yaml/serializer.py
+  h_a1ca0e9b4f9d10 1-111
+yaml/tokens.py
+  h_a1ca0e9b4f9d10 1-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "714ce49d59f5a81f7e358e95785713e469ecb02f",
+  "prompts": {},
+  "humans": {
+    "h_a1ca0e9b4f9d10": {
+      "author": "Tawfikalsadawi <alsadawi@tactics.consulting>"
+    }
+  }
+}
